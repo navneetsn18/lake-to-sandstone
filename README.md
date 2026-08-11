@@ -1,7 +1,12 @@
 # Lake to Sandstone
 
-A five-day Udaipur and Jaipur itinerary for four travellers, 15–20 September 2026.
-Three arrive from Delhi by overnight bus; one flies in from Bengaluru.
+A five-day Udaipur, Chittorgarh and Jaipur itinerary for four travellers,
+Wed 16 – Sun 20 September 2026, built to fit four days of leave.
+
+Three come overland from Delhi on the Tuesday night; one flies into Udaipur on the
+Wednesday and out of Jaipur at 19:00 on the Sunday. No car and no flights between
+cities — every crossing is a train or a bus, and all three long ones run overnight,
+so all five daytimes are spent somewhere worth being.
 
 Single static page, no build step, no dependencies. `index.html` is the whole site.
 
@@ -11,7 +16,7 @@ Single static page, no build step, no dependencies. `index.html` is the whole si
 - **Three budget modes** — shoestring, balanced, splurge. Switching one rewrites the
   itinerary and recosts the ledger live.
 - **A rain plan.** Every outdoor slot has an indoor twin; the weather toggle swaps them.
-- **Ranked option matrices** for all three transport legs.
+- **Ranked option matrices** for every transport leg, trains and buses only.
 
 ## Motion
 
