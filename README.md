@@ -1,50 +1,44 @@
-# Lake to Sandstone
+# Udaipur to Jaipur
 
-Two five-day Udaipur and Jaipur itineraries for four travellers,
-Wed 16 - Mon 21 September 2026, moved entirely by rail.
+A five-day trip for four people, 16 to 21 September 2026, moved by three trains.
+Three come out of Delhi on 20473 Chetak Express; one flies into Udaipur on the
+Thursday morning and home from Jaipur at 19:00 on the Monday. The cities are
+joined by 12982, which leaves Udaipur at 00:25.
 
-Both plans use the same bookings: 20473 Chetak Express out of Delhi Sarai
-Rohilla at 19:40 Wednesday, a Thursday-morning nonstop into Udaipur for the
-one coming from Bengaluru, 12982 out of Udaipur at 00:25, 12016 Ajmer
-Shatabdi home from Jaipur at ~17:35 Monday, and a 19:00 flight to Bengaluru.
+Single static page, no build step, no dependencies. `index.html` is the site.
 
-**Plan 1** takes the 00:25 on Friday night: two days in Udaipur, three in Jaipur.
-**Plan 2** takes it on Saturday night: three days in Udaipur including
-Kumbhalgarh and Ranakpur, two in Jaipur. About Rs 1,400 a head more.
+## The shape of it
 
-The only ticket that differs is the *date* on the 12982 booking - a 00:25
-departure belongs to the following calendar day.
+The page is a timetable, not an essay. Six sections, in the order you need them:
+pick a plan, read the trip, book the tickets, check the cost, see what you are
+skipping, pack.
 
-Single static page, no build step, no dependencies. `index.html` is the whole site.
+**Plan A** takes the 00:25 on Friday night: two days in Udaipur, three in Jaipur.
+**Plan B** takes it on Saturday: three days in Udaipur including Kumbhalgarh and
+Ranakpur, two in Jaipur. About Rs 1,400 a head more.
 
-## What it does
+Both plans use the identical five bookings. The only ticket that differs is the
+*date* on 12982, because a 00:25 departure belongs to the following calendar day.
 
-- **Day-by-day itinerary** with timings, costs and a written alternate for every slot.
-- **Two plans**, toggled on the deck; the itinerary, checklist and budget all follow.
-- **A what-you're-missing panel** under the two plans: what the chosen plan costs you,
-  what could still be bolted on, and what is honestly another trip.
-- **Three budget modes** — shoestring, balanced, splurge. Switching one rewrites the
-  itinerary and recosts the ledger live.
-- **A rain plan.** Every outdoor slot has an indoor twin; the weather toggle swaps them.
-- **Ranked option matrices** for every transport leg, trains and buses only.
+## Design notes
 
-## Motion
+Choosing a plan highlights it rather than hiding the other, so you can always see
+what you traded away. Detail lives in native `<details>` rather than behind
+toggles, so the page prints and searches whole.
 
-Scroll-driven CSS animations (`animation-timeline: scroll()` / `view()`) do the work
-off the main thread, with an `IntersectionObserver` fallback where that isn't supported.
-The accent colour interpolates from Pichola blue to Jaipur rose across the scroll.
-Everything collapses under `prefers-reduced-motion`.
+Motion is scroll-driven CSS with an `IntersectionObserver` fallback. There is no
+scroll listener anywhere. Everything collapses under `prefers-reduced-motion`,
+and both light and dark are complete palettes rather than inversions.
+
+Images are picsum stand-ins with descriptive seeds and an HTML comment above each
+naming the real subject, so swapping in actual photographs is one line per shot.
 
 ## Running it
 
-Open `index.html`. That's it.
-
-```
-python3 -m http.server 8000
-```
+Open `index.html`, or `python3 -m http.server 8000`.
 
 ## Numbers
 
-Fare bands and entry fees are drawn from published rates, not live inventory.
-Good to roughly 15%. Reconfirm flights, the Chittorgarh cab quote and monument
-timings before booking anything.
+Train timings are checked against published timetables. Fares and entry fees are
+September bands, not live inventory, so treat them as good to about 15%.
+Reconfirm every PNR before booking.
