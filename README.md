@@ -1,12 +1,13 @@
 # Lake to Sandstone
 
-A five-day Udaipur, Chittorgarh and Jaipur itinerary for four travellers,
-Wed 16 – Sun 20 September 2026, built to fit four days of leave.
+A five-day Udaipur and Jaipur itinerary for four travellers,
+Wed 16 - Mon 21 September 2026, moved entirely by rail.
 
-Three come overland from Delhi on the Tuesday night; one flies into Udaipur on the
-Wednesday and out of Jaipur at 19:00 on the Sunday. No car and no flights between
-cities — every crossing is a train or a bus, and all three long ones run overnight,
-so all five daytimes are spent somewhere worth being.
+Three come out of Delhi on 20473 Chetak Express; one flies into Udaipur on the
+Thursday morning and back out of Jaipur at 19:00 on the Monday. The cities are
+joined by 12982 at 00:25, and the Delhi three go home on 12016 Ajmer Shatabdi.
+Two of the three trains run overnight, which is what makes five full daytimes
+fit inside three days of her leave.
 
 Single static page, no build step, no dependencies. `index.html` is the whole site.
 
