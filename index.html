@@ -7,9 +7,9 @@
 <meta name="theme-color" content="#F2EFE9" media="(prefers-color-scheme: light)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%9E%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <title>Lake to Sandstone — Udaipur &amp; Jaipur, 16–21 Sep 2026</title>
-<meta name="description" content="A five-day Udaipur and Jaipur itinerary for four travellers moved entirely by rail — the Chetak out of Delhi, the 00:25 out of Udaipur, the Shatabdi home — with an alternate for every leg and a budget that recosts live.">
+<meta name="description" content="Two five-day Udaipur and Jaipur itineraries on the same three trains, 16-21 Sep 2026 — swap between them and the whole page, including the budget, recosts live.">
 <meta property="og:title" content="Lake to Sandstone — Udaipur &amp; Jaipur, 16–21 Sep 2026">
-<meta property="og:description" content="Three trains, three leave days, two cities. Every leg has a second option and the budget recosts live.">
+<meta property="og:description" content="Same trains, two ways to split the days. Toggle Plan 1 or Plan 2 and the itinerary and budget follow.">
 
 <style>
 /* ══════════════════════════════════════════════════════════════
@@ -581,6 +581,50 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
   .island{ top:12px; padding:5px }
   .deck{ top:62px }
 }
+
+/* ══════════ PLAN SWITCH ══════════
+   Two shapes for the same five days. Everything tagged data-p belongs to one
+   plan only; untagged content is shared. This rule must out-rank the weather
+   rules above (which re-assert display:grid at 0,3,0), hence !important —
+   it's a hard filter, not a style tweak. */
+[data-plan="1"] [data-p="2"],
+[data-plan="2"] [data-p="1"]{ display:none !important }
+
+/* the side-by-side shape comparison */
+.shapes{ display:grid; grid-template-columns:repeat(auto-fit,minmax(268px,1fr)); gap:16px; margin-bottom:22px }
+.shape{
+  padding:6px; border-radius:22px; background:var(--shell); border:1px solid var(--hair);
+  transition:border-color .45s var(--ease), box-shadow .45s var(--ease);
+}
+.shape[data-active="yes"]{ border-color:var(--accent-line); box-shadow:var(--lift-2) }
+.shape-core{ border-radius:16px; background:var(--core); border:1px solid var(--hair-2); padding:20px 22px }
+.shape h4{
+  display:flex; align-items:baseline; gap:10px; margin-bottom:4px;
+  font-family:var(--serif); font-weight:400; font-size:19px; letter-spacing:-.02em;
+}
+.shape h4 em{
+  font-family:var(--sans); font-style:normal; font-size:9.5px; font-weight:600;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--accent);
+  border:1px solid var(--accent-line); border-radius:4px; padding:2px 7px;
+}
+.shape > .shape-core > p{ font-size:13.8px; color:var(--ink-2); line-height:1.48; margin:0 0 14px }
+.shape ol{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:0 }
+.shape li{
+  display:grid; grid-template-columns:52px 1fr; gap:12px; align-items:baseline;
+  padding:7px 0; border-top:1px solid var(--hair-2); font-size:13.6px;
+}
+.shape li:first-child{ border-top:0 }
+.shape li b{
+  font-family:var(--mono); font-weight:400; font-size:12px; color:var(--ink-3);
+  font-variant-numeric:tabular-nums; letter-spacing:-.02em;
+}
+.shape li.move{ color:var(--accent) }
+.shape li.move b{ color:var(--accent) }
+.shape-foot{
+  margin-top:14px; padding-top:13px; border-top:1px solid var(--hair);
+  font-size:12.5px; color:var(--ink-3); display:flex; justify-content:space-between; gap:12px;
+}
+.shape-foot span:last-child{ font-family:var(--mono); font-variant-numeric:tabular-nums; letter-spacing:-.02em; color:var(--ink-2) }
 </style>
 </head>
 <body>
@@ -622,7 +666,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
       <div>
         <span class="badge">Wed 16 – Mon 21 September 2026</span>
         <h1><span>Lake to</span><span class="b">Sandstone</span></h1>
-        <p class="lede">Five days across Mewar and Dhundhar, moved entirely by rail. The Chetak out of Delhi on Wednesday night, two days on Pichola, the 00:25 out of Udaipur, three days in the Pink City, and the Shatabdi home on Monday evening.</p>
+        <p class="lede">Five days across Mewar and Dhundhar, moved entirely by rail. Same three trains, same timings, two ways to split the days between the two cities — pick one on the deck below and the whole page follows.</p>
       </div>
       <div class="pass">
         <dl class="pass-core">
@@ -630,7 +674,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <div class="pass-row"><dt>Back</dt><dd>Mon 21, evening</dd></div>
           <div class="pass-row"><dt>Her leave</dt><dd>3 days</dd></div>
           <div class="pass-row"><dt>Trains</dt><dd>3</dd></div>
-          <div class="pass-row"><dt>Forts</dt><dd>4</dd></div>
+          <div class="pass-row"><dt>Night train</dt><dd data-p="1">Fri 18, 00:25</dd><dd data-p="2">Sat 19, 00:25</dd></div>
           <div class="pass-strip"><span>Final call</span><span>JAI 19:00, Mon 21</span></div>
         </dl>
       </div>
@@ -644,6 +688,11 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
   <div class="deck-inner">
     <div class="deck-core">
       <span class="deck-label">Plan</span>
+      <div class="seg" role="group" aria-label="Which plan">
+        <button type="button" data-set="plan" data-val="1" aria-pressed="true">Plan 1</button>
+        <button type="button" data-set="plan" data-val="2" aria-pressed="false">Plan 2</button>
+      </div>
+      <span class="deck-label">Budget</span>
       <div class="seg" role="group" aria-label="Budget mode">
         <button type="button" data-set="mode" data-val="shoestring" aria-pressed="false">Shoestring</button>
         <button type="button" data-set="mode" data-val="balanced" aria-pressed="true">Balanced</button>
@@ -667,15 +716,80 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
   </div>
 </div>
 
+<!-- ════════ THE TWO SHAPES ════════ -->
+<section>
+  <div class="frame">
+    <div class="sec-head narrow rise">
+      <span class="badge">Two ways to cut it</span>
+      <h2>Same trains. Different split.</h2>
+      <p class="lede">The three trains and both flights are identical in either plan — <span class="n">20473</span> out of Delhi on Wednesday, <span class="n">12982</span> at 00:25, <span class="n">12016</span> home on Monday evening. The only question is which night you take the 00:25, and that decides whether Jaipur gets three days or Udaipur does.</p>
+    </div>
+
+    <div class="shapes rise d1">
+      <div class="shape" id="shape1">
+        <div class="shape-core">
+          <h4>Two in Mewar, three in Dhundhar <em>Plan 1</em></h4>
+          <p>Leave Udaipur on the Friday night. Jaipur gets a fort day, a walled-city day and an unhurried Monday.</p>
+          <ol>
+            <li><b>Wed 16</b><span>Delhi → <span class="n">20473</span>, 19:40</span></li>
+            <li><b>Thu 17</b><span>Udaipur — she lands late morning</span></li>
+            <li class="move"><b>Fri 18</b><span>Udaipur, then <span class="n">12982</span> at 00:25</span></li>
+            <li><b>Sat 19</b><span>Jaipur — Amer ridge</span></li>
+            <li><b>Sun 20</b><span>Jaipur — walled city</span></li>
+            <li><b>Mon 21</b><span>Jaipur — slow morning, then out</span></li>
+          </ol>
+          <div class="shape-foot"><span>Udaipur 2 · Jaipur 3</span><span>₹18,550 / ₹29,550</span></div>
+        </div>
+      </div>
+
+      <div class="shape" id="shape2">
+        <div class="shape-core">
+          <h4>Three in Mewar, two in Dhundhar <em>Plan 2</em></h4>
+          <p>Leave Udaipur on the Saturday night. The extra Mewar day buys Kumbhalgarh and Ranakpur; Jaipur compresses into two.</p>
+          <ol>
+            <li><b>Wed 16</b><span>Delhi → <span class="n">20473</span>, 19:40</span></li>
+            <li><b>Thu 17</b><span>Udaipur — she lands late morning</span></li>
+            <li><b>Fri 18</b><span>Udaipur — hills and havelis</span></li>
+            <li class="move"><b>Sat 19</b><span>Kumbhalgarh, then <span class="n">12982</span> at 00:25</span></li>
+            <li><b>Sun 20</b><span>Jaipur — Amer ridge</span></li>
+            <li><b>Mon 21</b><span>Jaipur — walled city, then out</span></li>
+          </ol>
+          <div class="shape-foot"><span>Udaipur 3 · Jaipur 2</span><span>₹19,950 / ₹30,950</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:34px">
+      <div class="split-sticky rise">
+        <h3>Which one, honestly</h3>
+      </div>
+      <div class="rise d1">
+        <div class="call">
+          <h4>Take Plan 1 if you want the forts done properly</h4>
+          <p>Jaipur has more to see than Udaipur and it is worse to rush. Three days there means Amer at opening on Saturday, the whole walled city on Sunday with the composite ticket still live, and a Monday where Bapu Bazaar gets three hours instead of one. It also leaves a spare morning for Jaigarh if Saturday overruns. This is the safer plan and the cheaper one.</p>
+        </div>
+        <div class="call">
+          <h4>Take Plan 2 if Kumbhalgarh is the point</h4>
+          <p>The third Mewar day is not a slow day — it's a 200 km round trip to a fort with the second-longest continuous wall on earth and a Jain temple carved from 1,444 unlike pillars. Neither is reachable on a two-day Udaipur stop. The cost is a compressed Jaipur: Amer and the walled city in two days, no slack, and the Monday ends at a departure board rather than a bazaar. Roughly ₹1,400 a head more.</p>
+        </div>
+        <div class="call">
+          <h4>What doesn't change either way</h4>
+          <p>Every booking. <span class="n">20473</span> Wednesday 19:40, her Thursday morning nonstop, <span class="n">12982</span> at 00:25, <span class="n">12016</span> Monday ~17:35, her 19:00 flight home. The only ticket that differs is the <em>date</em> on the <span class="n">12982</span> booking — Plan 1 books it dated Sat 19, Plan 2 dated Sun 20, because a 00:25 departure belongs to the following calendar day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ════════ THE SHAPE ════════ -->
 <section>
   <div class="frame split">
     <div class="split-sticky">
-      <span class="badge rise">The shape of it</span>
+      <span class="badge rise">Why this window</span>
       <h2 class="rise d1">Three trains,<br>three leave<br>days.</h2>
     </div>
     <div class="rise d2">
-      <p class="lede" style="max-width:none;margin-bottom:26px">Every long move on this trip is a train, and two of the three run overnight. That's what turns a Wednesday-to-Monday block into five full daytimes — and because Saturday and Sunday fall in the middle of it, she only spends three days of leave to be away for six.</p>
+      <p class="lede" style="max-width:none;margin-bottom:26px">Every long move is a train, and two of the three run overnight. That's what turns a Wednesday-to-Monday block into five full daytimes — and because Saturday and Sunday fall in the middle, she spends only three days of leave to be away for six.</p>
 
       <div class="ledger" style="margin-bottom:22px">
         <table>
@@ -683,18 +797,22 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <tbody>
             <tr><td>Wed 16</td><td>Delhi three board <span class="n">20473</span> at 19:40</td><td class="r">at home</td></tr>
             <tr><td>Thu 17</td><td>Udaipur — train in 07:48, she lands late morning</td><td class="r">leave 1</td></tr>
-            <tr><td>Fri 18</td><td>Udaipur — then <span class="n">12982</span> at 00:25 that night</td><td class="r">leave 2</td></tr>
-            <tr><td>Sat 19</td><td>Jaipur — in around dawn, Amer ridge</td><td class="r">weekend</td></tr>
-            <tr><td>Sun 20</td><td>Jaipur — the Pink City on foot</td><td class="r">weekend</td></tr>
-            <tr><td>Mon 21</td><td>Jaipur — slow morning, then out in the evening</td><td class="r">leave 3</td></tr>
+            <tr data-p="1"><td>Fri 18</td><td>Udaipur — then <span class="n">12982</span> at 00:25 that night</td><td class="r">leave 2</td></tr>
+            <tr data-p="2"><td>Fri 18</td><td>Udaipur — hills at dawn, havelis after dark</td><td class="r">leave 2</td></tr>
+            <tr data-p="1"><td>Sat 19</td><td>Jaipur — in around dawn, Amer ridge</td><td class="r">weekend</td></tr>
+            <tr data-p="2"><td>Sat 19</td><td>Kumbhalgarh and Ranakpur — then <span class="n">12982</span> at 00:25</td><td class="r">weekend</td></tr>
+            <tr data-p="1"><td>Sun 20</td><td>Jaipur — the walled city on foot</td><td class="r">weekend</td></tr>
+            <tr data-p="2"><td>Sun 20</td><td>Jaipur — in around dawn, Amer ridge</td><td class="r">weekend</td></tr>
+            <tr data-p="1"><td>Mon 21</td><td>Jaipur — slow morning, then out in the evening</td><td class="r">leave 3</td></tr>
+            <tr data-p="2"><td>Mon 21</td><td>Jaipur — walled city, then out in the evening</td><td class="r">leave 3</td></tr>
           </tbody>
         </table>
-        <p class="ledger-note">She has four days of leave available and this uses three. The spare is worth keeping — a Tuesday buffer costs nothing and covers a delayed flight, which on a 19:00 Monday departure is not a hypothetical.</p>
+        <p class="ledger-note">She has four days of leave and this uses three. The spare is worth keeping — a Tuesday buffer costs nothing and covers a delayed flight, which on a 19:00 Monday departure is not a hypothetical.</p>
       </div>
 
       <div class="call">
         <h4>Every train on this page is confirmed running</h4>
-        <p><span class="n">20473</span> Chetak Express, <span class="n">12982</span> Asarva–Jaipur Superfast and <span class="n">12016</span> Ajmer Shatabdi all run daily. <span class="n">19666</span> Udaipur–Khajuraho runs daily too. <span class="n">15716</span> Garib Nawaz runs Monday, Tuesday and Thursday only — the 21st is a Monday, so it is bookable, but read the note in the departures matrix before you take it.</p>
+        <p><span class="n">20473</span> Chetak Express, <span class="n">12982</span> Asarva–Jaipur Superfast and <span class="n">12016</span> Ajmer Shatabdi all run daily, as does <span class="n">19666</span> Udaipur–Khajuraho. <span class="n">15716</span> Garib Nawaz runs Monday, Tuesday and Thursday only — the 21st is a Monday, so it is bookable, but read the note in the departures matrix before you take it.</p>
       </div>
       <div class="call">
         <h4>Mid-September is the cheat code</h4>
@@ -710,7 +828,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
     <div class="sec-head narrow rise">
       <span class="badge">Wed 16 – Thu 17 Sep · converging</span>
       <h2>Four people, two doors, one city.</h2>
-      <p class="lede">The Delhi three take the Chetak out of Sarai Rohilla on Wednesday evening. She takes the morning nonstop on Thursday. Both arrive inside four hours of each other, and the group is whole by lunch.</p>
+      <p class="lede">Identical in both plans. The Delhi three take the Chetak out of Sarai Rohilla on Wednesday evening; she takes the morning nonstop on Thursday. Both arrive inside four hours of each other and the group is whole by lunch.</p>
     </div>
 
     <div class="split">
@@ -719,8 +837,8 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <h3 style="margin-bottom:6px">Delhi × 3 → Udaipur</h3>
           <p style="color:var(--ink-2);font-size:14.6px;margin-bottom:20px">Wed 16 Sep evening → Thu 17 Sep morning. Rail, as planned.</p>
           <div class="matrix">
-            <div class="opt pick"><span class="opt-rank">01</span><div><h4><span class="n">20473</span> Chetak Express</h4><p>Delhi Sarai Rohilla <strong>19:40</strong> → Udaipur City <strong>07:48</strong>. Twelve hours, 673 km, runs daily. Book 3A; sleeper class is ₹450 if the budget is tight. Sarai Rohilla is not New Delhi station — allow for that on the way there.</p></div><span class="rs">₹1,300<small>3A</small></span></div>
-            <div class="opt"><span class="opt-rank">02</span><div><h4><span class="n">12963</span> Mewar Express</h4><p>Hazrat Nizamuddin 19:00 → Udaipur City 07:35. Twenty minutes earlier in, and Nizamuddin is easier to reach than Sarai Rohilla for most of Delhi. The obvious fallback if 20473 waitlists.</p></div><span class="rs">₹1,350<small>3A</small></span></div>
+            <div class="opt pick"><span class="opt-rank">01</span><div><h4><span class="n">20473</span> Chetak Express</h4><p>Delhi Sarai Rohilla <strong>19:40</strong> → Udaipur City <strong>07:48</strong>. Twelve hours, 673 km, runs daily. Book 3A; sleeper class is ₹450 if the budget is tight. Sarai Rohilla is not New Delhi station — allow for that getting there.</p></div><span class="rs">₹1,300<small>3A</small></span></div>
+            <div class="opt"><span class="opt-rank">02</span><div><h4><span class="n">12963</span> Mewar Express</h4><p>Hazrat Nizamuddin 19:00 → Udaipur City 07:35. Thirteen minutes earlier in, and Nizamuddin is easier to reach than Sarai Rohilla for most of Delhi. The obvious fallback if 20473 waitlists.</p></div><span class="rs">₹1,350<small>3A</small></span></div>
             <div class="opt"><span class="opt-rank">03</span><div><h4>Volvo AC sleeper, 2+1</h4><p>Shrinath, Vikas, Zingbus or VGO from Kashmere Gate and Dhaula Kuan, 17:30–21:15, into Udiapole 06:30–08:00. Worth knowing about only because it books right up to the day of travel when the trains don't.</p></div><span class="rs">₹1,400<small>13 h</small></span></div>
             <div class="opt"><span class="opt-rank">04</span><div><h4>RSRTC ordinary AC</h4><p>Government service, no frills, same road time. The genuine floor for this leg and survivable for one night.</p></div><span class="rs">₹800<small>11 h 15</small></span></div>
           </div>
@@ -732,7 +850,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <h3 style="margin-bottom:6px">Bengaluru × 1 → Udaipur</h3>
           <p style="color:var(--ink-2);font-size:14.6px;margin-bottom:20px">Thu 17 Sep, morning nonstop. Confirm it runs on that weekday before anything else gets booked.</p>
           <div class="matrix">
-            <div class="opt pick"><span class="opt-rank">01</span><div><h4>BLR → UDR morning nonstop</h4><p>IndiGo, with Air India Express also on the route — about 15 flights a week between them, so <strong>not daily</strong>. A morning departure lands late morning and puts her at Lal Ghat by noon, with the afternoon intact. Dabok is 22 km out; prepaid taxi ₹550–700.</p></div><span class="rs">₹6,800<small>2 h 20</small></span></div>
+            <div class="opt pick"><span class="opt-rank">01</span><div><h4>BLR → UDR morning nonstop</h4><p>IndiGo, with Air India Express also on the route — about 15 flights a week between them, so <strong>not daily</strong>. A morning departure lands late morning and puts her at Lal Ghat by noon with the afternoon intact. Dabok is 22 km out; prepaid taxi ₹550–700.</p></div><span class="rs">₹6,800<small>2 h 20</small></span></div>
             <div class="opt"><span class="opt-rank">02</span><div><h4>BLR → Ahmedabad, then overland</h4><p>Far more frequent and often ₹2,000 cheaper. Then a 4 h 30 drive or the Ahmedabad–Udaipur bus. Needs a Wednesday-night departure to still land Thursday morning.</p></div><span class="rs">₹4,900<small>+5 h road</small></span></div>
             <div class="opt"><span class="opt-rank">03</span><div><h4>BLR → Delhi Wed, then the Chetak</h4><p>Fly up Wednesday afternoon and take <span class="n">20473</span> with everyone else. Cheapest total of any routing and the trip starts as a group rather than a rendezvous. Costs her the Wednesday evening — and a fourth leave day.</p></div><span class="rs">₹5,500<small>combined</small></span></div>
             <div class="opt"><span class="opt-rank">04</span><div><h4>One-stop via Delhi or Mumbai</h4><p>The cheapest fares on the route, but 6–9 hours door to door. On a Thursday that eats most of the first day in Udaipur.</p></div><span class="rs">₹4,600<small>1 stop</small></span></div>
@@ -743,7 +861,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
     <div class="call rise d2" style="margin-top:26px;max-width:var(--measure)">
       <h4>Book in this order</h4>
-      <p>Her two air legs first — largest line item, and the only cost that gets meaningfully worse with delay. Then all three trains on the same sitting: reservations open exactly 60 days out, and <span class="n">20473</span>, <span class="n">12982</span> and <span class="n">12016</span> all run full in September. Rooms can wait.</p>
+      <p>Her two air legs first — largest line item, and the only cost that gets meaningfully worse with delay. Then all three trains in one sitting: reservations open exactly 60 days out and <span class="n">20473</span>, <span class="n">12982</span> and <span class="n">12016</span> all run full in September. Decide Plan 1 or Plan 2 before you book <span class="n">12982</span> — it's the one ticket whose date depends on the answer. Rooms can wait.</p>
     </div>
   </div>
 </section>
@@ -751,11 +869,14 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 <!-- ════════ OVERTURE: UDAIPUR ════════ -->
 <div class="overture ov-udr" id="udaipur">
   <div class="frame">
-    <span class="badge rise">Days 1–2 · Mewar</span>
+    <span class="badge rise"><span data-p="1">Days 1–2 · Mewar</span><span data-p="2">Days 1–3 · Mewar</span></span>
     <h2 class="rise d1">Udaipur</h2>
     <p class="lede rise d2">A city built to be looked at from the water. Everything worth doing sits within twenty minutes' walk of Gangaur Ghat — which is exactly why you stay inside the old city and not in a business hotel by the bypass.</p>
     <div class="ov-meta rise d3">
-      <span>Thu + Fri</span><span>Lal Ghat / Hanuman Ghat</span><span>2 nights</span><span>Scooters ₹400/day</span><span>Sunset 18:35</span>
+      <span data-p="1">Thu + Fri</span><span data-p="2">Thu + Fri + Sat</span>
+      <span>Lal Ghat / Hanuman Ghat</span>
+      <span data-p="1">2 nights</span><span data-p="2">3 nights</span>
+      <span>Scooters ₹400/day</span><span>Sunset 18:35</span>
     </div>
   </div>
 </div>
@@ -764,7 +885,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
   <div class="frame">
     <div class="cascade">
 
-      <!-- DAY 1 -->
+      <!-- DAY 1 — shared -->
       <article class="day rise"><div class="bezel"><div class="core">
         <div class="day-top">
           <span class="day-chip">DAY 01</span>
@@ -855,7 +976,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-m="bal spl">
             <time>20:30</time>
-            <div><h4>Dinner at Ambrai</h4><p>Across the water at Amet Haveli, with the entire lit City Palace as the backdrop. Reserve — this is the one table in Udaipur worth planning around, and tonight is the night with nowhere to be after.</p>
+            <div><h4>Dinner at Ambrai</h4><p>Across the water at Amet Haveli, with the entire lit City Palace as the backdrop. Reserve — this is the one table in Udaipur worth planning around.</p>
               <div class="alt"><strong>Alternates</strong>Jaiwana Haveli rooftop, same view, two-thirds the price · Tribute for better laal maas and no view · Charcoal by Carlsson for grills.</div>
             </div>
             <span class="rs">₹400</span>
@@ -864,7 +985,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <div class="slot" data-m="shoe">
             <time>20:30</time>
             <div><h4>Rooftop dinner at your own guesthouse</h4><p>Every place on Lal Ghat has a terrace and a kitchen. Same lake, same lit palace, a third of the price, and you're already home.</p>
-              <div class="alt"><strong>Worth the upgrade?</strong>Ambrai at ₹400 a head is the splurge nobody regrets. Tomorrow night ends on a station platform, so tonight is the one to spend on.</div>
+              <div class="alt"><strong>Worth the upgrade?</strong>Ambrai at ₹400 a head is the splurge nobody regrets. Spend one Udaipur evening there.</div>
             </div>
             <span class="rs">₹180</span>
           </div>
@@ -872,11 +993,12 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
         </div>
       </div></div></article>
 
-      <!-- DAY 2 -->
+      <!-- DAY 2 — shared body, different tail -->
       <article class="day rise"><div class="bezel"><div class="core">
         <div class="day-top">
           <span class="day-chip">DAY 02</span>
-          <h3>Hills at dawn, and a very late train</h3>
+          <h3 data-p="1">Hills at dawn, and a very late train</h3>
+          <h3 data-p="2">Hills at dawn, havelis after dark</h3>
           <span class="day-when">Fri 18 Sep</span>
         </div>
         <div class="day-body">
@@ -932,7 +1054,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <div class="slot" data-w="dry" data-m="shoe bal spl">
             <time>16:00</time>
             <div><h4>Sajjangarh Monsoon Palace<span class="pill">Photo</span></h4><p>A hilltop palace above the sanctuary with the whole lake system laid out below. Private cars stop at the gate — take the shuttle. Go late so you land in golden hour.</p>
-              <div class="alt"><strong>Alternates</strong>Karni Mata ropeway at sunset ₹150 · Deen Dayal Upadhyay Park, free, over Fateh Sagar · Ranakpur's Jain temple as a half-day bus trip if you want marble over views.</div>
+              <div class="alt"><strong>Alternates</strong>Karni Mata ropeway at sunset ₹150 · Deen Dayal Upadhyay Park, free, over Fateh Sagar · Eklingji and Nagda temples, 22 km north, if you'd rather have carving than a view.</div>
             </div>
             <span class="rs">₹280</span>
           </div>
@@ -955,7 +1077,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-m="bal spl">
             <time>20:30</time>
-            <div><h4>Laal maas at Tribute</h4><p>The Mewari mutton curry Rajasthan is actually famous for — red from Mathania chillies, not from tomato. Order dal baati churma alongside and share both. You have four hours to kill after this and nowhere to be, so take your time.</p>
+            <div><h4>Laal maas at Tribute</h4><p>The Mewari mutton curry Rajasthan is actually famous for — red from Mathania chillies, not from tomato. Order dal baati churma alongside and share both.</p>
               <div class="alt"><strong>Alternates</strong>Kumbha Rooftop for the same dish, cheaper · 1559 AD in a garden setting · Millets again if half the group is vegetarian.</div>
             </div>
             <span class="rs">₹450</span>
@@ -963,32 +1085,142 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-m="shoe">
             <time>20:30</time>
-            <div><h4>Thali near the guesthouse</h4><p>Eat cheap and close, then go back and lie down for two hours. The train is at 00:25 and you will regret not doing this.</p>
-              <div class="alt"><strong>Worth the upgrade?</strong>One laal maas dinner at ₹450 is the meal you'll describe when you get home, and this is your last night in Mewar.</div>
+            <div><h4>Thali near the guesthouse</h4><p>Eat cheap and close. Tomorrow starts at half past seven either way.</p>
+              <div class="alt"><strong>Worth the upgrade?</strong>One laal maas dinner at ₹450 is the meal you'll describe when you get home.</div>
             </div>
             <span class="rs">₹200</span>
           </div>
 
-          <div class="slot" data-m="shoe bal spl">
+          <!-- Plan 1 only: the night departure -->
+          <div class="slot" data-p="1" data-m="shoe bal spl">
             <time>22:30</time>
-            <div><h4>Keep the room until the last minute</h4><p>You've paid for Friday night — use it. Shower, repack, sleep for an hour if you can. Check out at 23:30, not at noon; ask when you book and nobody will mind.</p>
+            <div><h4>Keep the room until the last minute<span class="pill">Plan 1</span></h4><p>You've paid for Friday night — use it. Shower, repack, sleep for an hour if you can. Check out at 23:30, not at noon; ask when you book and nobody will mind.</p>
               <div class="alt"><strong>Alternates</strong>Check out at noon and leave bags at the desk, saving nothing and gaining a long evening with nowhere to sit · Udaipur City has retiring rooms if the guesthouse won't play.</div>
             </div>
             <span class="rs">Included</span>
           </div>
 
+          <div class="slot" data-p="1" data-m="shoe bal spl">
+            <time>23:45</time>
+            <div><h4>Auto to Udaipur City station<span class="pill">Plan 1</span></h4><p>Fifteen minutes at that hour. Be on the platform by midnight — <span class="n">12982</span> originates far away at Asarva and the platform number can move late.</p>
+              <div class="alt"><strong>Alternates</strong>On the <span class="n">19666</span> option you leave at 21:50 instead, so the whole evening shifts three hours earlier and dinner at Tribute goes.</div>
+            </div>
+            <span class="rs">₹120</span>
+          </div>
+
+          <div class="slot" data-p="1" data-m="shoe bal spl">
+            <time>00:25</time>
+            <div><h4><span class="n">12982</span> out of Udaipur City<span class="pill">Night train</span></h4><p>Technically the small hours of Saturday, so the ticket is dated Sat 19. Ten-minute halt, so board briskly. 3A, lower berths, alarm set.</p>
+              <div class="alt"><strong>Alternates</strong>Every routing is in the matrix below, including <span class="n">19666</span> at 21:50 and the direct day train.</div>
+            </div>
+            <span class="rs">₹850</span>
+          </div>
+
+          <!-- Plan 2 only: an ordinary night -->
+          <div class="slot" data-p="2" data-m="shoe bal spl">
+            <time>22:00</time>
+            <div><h4>An early night, for once<span class="pill">Plan 2</span></h4><p>Tomorrow is a 200 km round trip into the Aravallis and you want to leave by 07:30. This is the only night of the trip with a genuine reason to be asleep before midnight.</p>
+              <div class="alt"><strong>Alternates</strong>Sunset Terrace at the Fateh Prakash for a nightcap over the lake · the Gangaur Ghat steps, which stay busy until eleven.</div>
+            </div>
+            <span class="rs">—</span>
+          </div>
+
+        </div>
+      </div></div></article>
+
+      <!-- DAY 3 — PLAN 2 ONLY: Kumbhalgarh + Ranakpur -->
+      <article class="day rise" data-p="2"><div class="bezel"><div class="core">
+        <div class="day-top">
+          <span class="day-chip">DAY 03</span>
+          <h3>The great wall, the carved temple, and a very late train</h3>
+          <span class="day-when">Sat 19 Sep</span>
+        </div>
+        <div class="day-body">
+
+          <div class="slot" data-m="bal spl">
+            <time>07:30</time>
+            <div><h4>Out of Udaipur, north into the Aravallis</h4><p>Shared cab booked through the guesthouse the night before — ₹4,000–4,800 for the car, all day, both sites, back by evening. Get the price and the return time written down before you get in.</p>
+              <div class="alt"><strong>Alternates</strong>RSRTC bus to Kelwara then a shared jeep up to the fort gate, ₹250 total each — doable, adds two hours, and makes Ranakpur on the same day very tight.</div>
+            </div>
+            <span class="rs">₹1,100</span>
+          </div>
+
+          <div class="slot" data-m="shoe">
+            <time>06:45</time>
+            <div><h4>RSRTC bus toward Kelwara</h4><p>From Udiapole. Two and a half hours to Kelwara, then a shared jeep the last 5 km up to the fort gate. Cheap and entirely normal, but it commits you to Kumbhalgarh only — Ranakpur won't fit.</p>
+              <div class="alt"><strong>Worth the upgrade?</strong>₹1,100 a head for the cab buys you both sites and gets you back for the train without watching a clock. On the one day this plan exists for, take it.</div>
+            </div>
+            <span class="rs">₹250</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>09:45</time>
+            <div><h4>Kumbhalgarh Fort<span class="pill">Fort</span></h4><p>A perimeter wall 36 km long — the second longest continuous wall on earth after the Great Wall — wrapped around 360 temples and the palace where Maharana Pratap was born. Walk out along the ramparts; almost nobody does, and that's the whole point of coming.</p>
+              <div class="alt"><strong>Alternates</strong>Add the ₹500 guide split four ways · the wildlife sanctuary jeep safari at ₹1,500, which costs you Ranakpur · the 18:45 sound-and-light show, which costs you the train.</div>
+            </div>
+            <span class="rs">₹40</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>12:30</time>
+            <div><h4>Lunch at the fort gate</h4><p>The dhabas outside the main entrance do dal, bajra roti and chai. Nothing remarkable, and you have an hour's drive next.</p>
+              <div class="alt"><strong>Alternates</strong>Aodhi hotel just below the fort for a proper sit-down at ₹600 · carry something from Udaipur and eat in the car.</div>
+            </div>
+            <span class="rs">₹200</span>
+          </div>
+
+          <div class="slot" data-m="bal spl">
+            <time>14:15</time>
+            <div><h4>Ranakpur Jain Temple<span class="pill">Photo</span></h4><p>Fourteen hundred and forty-four marble pillars, no two carved alike, under twenty-nine halls of ceiling. Non-Jain visitors are admitted from 12:00, which is why this is the afternoon half of the day and not the morning. Shoes and leather off at the door; shoulders and knees covered.</p>
+              <div class="alt"><strong>Alternates</strong>Skip it, go back early, and spend the last Udaipur evening on the ghats instead · the Sun Temple and Amba Mata next door, both free and both empty.</div>
+            </div>
+            <span class="rs">₹200</span>
+          </div>
+
+          <div class="slot" data-m="shoe">
+            <time>14:15</time>
+            <div><h4>Back down to Udaipur</h4><p>On the bus routing there isn't time for Ranakpur. Head back from Kelwara and take the late afternoon on Fateh Sagar instead.</p>
+              <div class="alt"><strong>Worth the upgrade?</strong>Ranakpur is the better of the two sights for most people. If you can only do one, the cab that gets you both is ₹850 more than the bus that gets you one.</div>
+            </div>
+            <span class="rs">₹250</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>18:30</time>
+            <div><h4>Back in Udaipur, bags out of the room</h4><p>You've paid for Saturday night — keep it until 23:30 and use it as a bathroom. Ask when you book; nobody refuses and nobody offers.</p>
+              <div class="alt"><strong>Alternates</strong>Retiring rooms at Udaipur City station if the guesthouse won't hold it · a ₹400 half-day extension, which is the same thing with a name on it.</div>
+            </div>
+            <span class="rs">Included</span>
+          </div>
+
+          <div class="slot" data-m="bal spl">
+            <time>20:00</time>
+            <div><h4>Last dinner in Mewar — Ambrai or Tribute</h4><p>Whichever you didn't do on Thursday. You have four hours and nowhere to be, which after a day in the Aravallis is the right way to end it.</p>
+              <div class="alt"><strong>Alternates</strong>Jaiwana rooftop for the view at two-thirds the price · Millets of Mewar if the group wants something lighter before a train.</div>
+            </div>
+            <span class="rs">₹450</span>
+          </div>
+
+          <div class="slot" data-m="shoe">
+            <time>20:00</time>
+            <div><h4>Thali near the guesthouse, then lie down</h4><p>Eat cheap and close, then go back and sleep for two hours. The train is at 00:25 and you will regret not doing this.</p>
+              <div class="alt"><strong>Worth the upgrade?</strong>This is your last night in Udaipur. One dinner over the water at ₹450 is a reasonable way to mark it.</div>
+            </div>
+            <span class="rs">₹200</span>
+          </div>
+
           <div class="slot" data-m="shoe bal spl">
             <time>23:45</time>
             <div><h4>Auto to Udaipur City station</h4><p>Fifteen minutes at that hour. Be on the platform by midnight — <span class="n">12982</span> originates far away at Asarva and the platform number can move late.</p>
-              <div class="alt"><strong>Alternates</strong>On the <span class="n">19666</span> option you're leaving at 21:50 instead, so this whole evening shifts three hours earlier and you skip dinner at Tribute.</div>
+              <div class="alt"><strong>Alternates</strong>On the <span class="n">19666</span> option you'd leave at 21:50, which on this plan means abandoning Ranakpur. Not worth it.</div>
             </div>
             <span class="rs">₹120</span>
           </div>
 
           <div class="slot" data-m="shoe bal spl">
             <time>00:25</time>
-            <div><h4><span class="n">12982</span> out of Udaipur City<span class="pill">Night train</span></h4><p>Technically the small hours of Saturday. Ten-minute halt, so board briskly. 3A, lower berths, alarm set for the arrival — the details and every alternative are in the matrix below.</p>
-              <div class="alt"><strong>Alternates</strong><span class="n">19666</span> Udaipur–Khajuraho at 21:50 for a civilised bedtime · the direct Superfast by day if two night trains is one too many.</div>
+            <div><h4><span class="n">12982</span> out of Udaipur City<span class="pill">Night train</span></h4><p>Technically the small hours of Sunday, so on this plan the ticket is dated <strong>Sun 20</strong> — the single most common way to book this leg wrong. Ten-minute halt, board briskly, lower berths, alarm set.</p>
+              <div class="alt"><strong>Alternates</strong>The matrix below covers every routing, though on Plan 2 the day-train option doesn't work — it would eat your only full Jaipur day.</div>
             </div>
             <span class="rs">₹850</span>
           </div>
@@ -1003,10 +1235,10 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 <!-- ════════ OVERTURE: THE NIGHT TRAIN ════════ -->
 <div class="overture ov-mid" id="transit">
   <div class="frame">
-    <span class="badge rise">Fri 18 into Sat 19 · 00:25 departure</span>
+    <span class="badge rise"><span data-p="1">Fri 18 into Sat 19 · 00:25 departure</span><span data-p="2">Sat 19 into Sun 20 · 00:25 departure</span></span>
     <h2 class="rise d1">The 00:25<br>out of Udaipur</h2>
-    <p class="lede rise d2">Leaving in the small hours is the whole trick: you get the entire Friday in Mewar — sunrise on Bahubali, Sajjangarh at golden hour, a long last dinner — and you still wake up in Dhundhar with Saturday untouched. The price is one broken night, and a room you keep until half past eleven.</p>
-    <div class="ov-meta rise d3"><span><span class="n">12982</span> Asarva–Jaipur SF</span><span>Out 00:25</span><span>In around dawn</span><span>3A ₹850</span></div>
+    <p class="lede rise d2">Leaving in the small hours is the whole trick: you keep the entire last day in Mewar — sunrise on the hills, golden hour at the fort, a long final dinner — and still wake up in Dhundhar with the next day untouched. The price is one broken night and a room held until half past eleven.</p>
+    <div class="ov-meta rise d3"><span><span class="n">12982</span> Asarva–Jaipur SF</span><span>Out 00:25</span><span>In around dawn</span><span>3A ₹850</span><span data-p="1">Ticket dated Sat 19</span><span data-p="2">Ticket dated Sun 20</span></div>
   </div>
 </div>
 
@@ -1015,19 +1247,20 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
     <div class="split-sticky rise">
       <span class="badge">Every way to do this leg</span>
       <h3>Udaipur to Jaipur,<br>five ways,<br>all on rails.</h3>
-      <p style="color:var(--ink-2);font-size:15px;margin-top:14px">Per person, 3A unless stated. Rank 01 is the plan above. The trade between the top two is simply how late you want to be awake against how much of Friday evening you keep.</p>
+      <p style="color:var(--ink-2);font-size:15px;margin-top:14px">Per person, 3A unless stated. Rank 01 is the plan above. The trade between the top two is simply how late you want to be awake against how much of the last Mewar evening you keep.</p>
     </div>
     <div class="matrix rise d1">
-      <div class="opt pick"><span class="opt-rank">01</span><div><h4><span class="n">12982</span> Asarva–Jaipur Superfast</h4><p>Udaipur City <strong>00:25</strong>, into Jaipur around dawn. Keeps all of Friday and delivers a full Saturday. The one you asked for, and the right call.</p></div><span class="rs">₹850<small>3A, night</small></span></div>
-      <div class="opt"><span class="opt-rank">02</span><div><h4><span class="n">19666</span> Udaipur–Khajuraho Express</h4><p>Udaipur City <strong>21:50</strong>, daily, into Jaipur in the early hours. A humane bedtime and a proper night's sleep on board — but you give up the Friday evening, which means no Sajjangarh sunset and no last dinner.</p></div><span class="rs">₹800<small>3A, night</small></span></div>
-      <div class="opt"><span class="opt-rank">03</span><div><h4><span class="n">12982</span> in 2A</h4><p>Same train, two berths a bay instead of six, curtains, and a genuine chance of sleeping through a 00:25 boarding. On a night this short it is the upgrade that actually earns its money.</p></div><span class="rs">₹1,250<small>2A, night</small></span></div>
-      <div class="opt"><span class="opt-rank">04</span><div><h4>Direct Superfast, by day</h4><p>Roughly 06:15 → 13:35. A full night in a bed, and you lose Saturday morning at Amer instead. Take this if two night journeys in five days is one too many.</p></div><span class="rs">₹600<small>7 h 20, day</small></span></div>
+      <div class="opt pick"><span class="opt-rank">01</span><div><h4><span class="n">12982</span> Asarva–Jaipur Superfast</h4><p>Udaipur City <strong>00:25</strong>, into Jaipur around dawn. Keeps all of the previous day and delivers a full one on arrival. The one you asked for, and the right call in both plans.</p></div><span class="rs">₹850<small>3A, night</small></span></div>
+      <div class="opt"><span class="opt-rank">02</span><div><h4><span class="n">19666</span> Udaipur–Khajuraho Express</h4><p>Udaipur City <strong>21:50</strong>, daily, into Jaipur in the early hours. A humane bedtime and a proper night's sleep on board — but you give up the last evening, which on Plan 1 means no Sajjangarh sunset and on Plan 2 means no Ranakpur.</p></div><span class="rs">₹800<small>3A, night</small></span></div>
+      <div class="opt"><span class="opt-rank">03</span><div><h4><span class="n">12982</span> in 2A</h4><p>Same train, two berths a bay instead of six, curtains, and a genuine chance of sleeping through a 00:25 boarding. On a night this short it's the upgrade that earns its money.</p></div><span class="rs">₹1,250<small>2A, night</small></span></div>
+      <div class="opt"><span class="opt-rank">04</span><div><h4>Direct Superfast, by day</h4><p>Roughly 06:15 → 13:35. A full night in a bed, and you lose the following morning at Amer instead. Viable on Plan 1, which has Jaipur days to spare. On Plan 2 it costs you half of your only full Jaipur day.</p></div><span class="rs">₹600<small>7 h 20, day</small></span></div>
       <div class="opt"><span class="opt-rank">05</span><div><h4>Overnight Volvo AC sleeper</h4><p>Udiapole ~22:00 → Sindhi Camp ~06:00. Books until the day of travel, which is the only reason to consider it once the trains are open.</p></div><span class="rs">₹700<small>8 h, night</small></span></div>
     </div>
 
     <div class="call rise d2" style="grid-column:1/-1;margin-top:8px">
-      <h4>Two things to check on the PNR</h4>
-      <p><strong>Where it actually stops.</strong> <span class="n">12982</span> is timetabled as the Asarva–Khatipura service. Khatipura is a Jaipur suburban station about 8 km northwest of Jaipur Junction. Confirm your ticket is issued to <em>Jaipur Jn</em> and not Khatipura, or plan for a longer auto at six in the morning.</p>
+      <h4>Three things to check on the PNR</h4>
+      <p><strong>The date.</strong> A 00:25 departure belongs to the following calendar day. Plan 1 books <span class="n">12982</span> dated <strong>Sat 19</strong>; Plan 2 books it dated <strong>Sun 20</strong>. Get this wrong and you have a ticket for a train that left twenty-four hours earlier.</p>
+      <p><strong>Where it actually stops.</strong> <span class="n">12982</span> is timetabled as the Asarva–Khatipura service. Khatipura is a Jaipur suburban station about 8 km northwest of Jaipur Junction. Confirm the ticket is issued to <em>Jaipur Jn</em>, or plan for a longer auto at six in the morning.</p>
       <p><strong>The arrival time.</strong> Listed arrival runs around 05:05, which would be a fast run for 400-odd km. Treat anything between 05:00 and 07:00 as normal and don't book a 07:00 activity against it.</p>
     </div>
   </div>
@@ -1036,14 +1269,23 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 <!-- ════════ OVERTURE: JAIPUR ════════ -->
 <div class="overture ov-jai" id="jaipur">
   <div class="frame">
-    <span class="badge rise">Days 3–5 · Dhundhar</span>
+    <span class="badge rise"><span data-p="1">Days 3–5 · Dhundhar</span><span data-p="2">Days 4–5 · Dhundhar</span></span>
     <h2 class="rise d1">Jaipur</h2>
-    <p class="lede rise d2">India's first planned city, painted pink in 1876 to flatter a visiting prince and never repainted since. Three days here instead of two, which is the real gift of the Monday — the forts get a day, the walled city gets a day, and the last morning can be slow.</p>
-    <div class="ov-meta rise d3"><span>Sat + Sun + Mon</span><span>MI Road / Hathroi</span><span>Composite ₹600 · 2 days</span><span>Sunset 18:25</span><span>Out 19:00 Mon</span></div>
-    <div class="call rise d3" style="margin-top:26px;max-width:var(--measure)">
+    <p class="lede rise d2" data-p="1">India's first planned city, painted pink in 1876 to flatter a visiting prince and never repainted since. Three days here, which is the real gift of the Monday — the forts get a day, the walled city gets a day, and the last morning can be slow.</p>
+    <p class="lede rise d2" data-p="2">India's first planned city, painted pink in 1876 to flatter a visiting prince and never repainted since. Two days here, which is enough but not generous — the forts get Sunday, the walled city gets Monday, and nothing gets a second pass.</p>
+    <div class="ov-meta rise d3">
+      <span data-p="1">Sat + Sun + Mon</span><span data-p="2">Sun + Mon</span>
+      <span>MI Road / Hathroi</span><span>Composite ₹600 · 2 days</span><span>Sunset 18:25</span><span>Out 19:00 Mon</span>
+    </div>
+    <div class="call rise d3" data-p="1" style="margin-top:26px;max-width:var(--measure)">
       <h4>Two things about these three days</h4>
-      <p><strong>Buy the composite ticket on Saturday, not Sunday.</strong> It covers eight monuments and is valid two days — Saturday and Sunday. Amer, Nahargarh, Hawa Mahal, Jantar Mantar, Albert Hall and Isarlat all sit inside it. Monday's plan is deliberately built from things that don't need it.</p>
-      <p><strong>Book the room from Friday night.</strong> You arrive off a train at dawn on Saturday. Paying for the night you spent moving is what buys a room to walk into rather than four people in a lobby. It's ₹900 for the room and it is the best ₹225 a head on this page.</p>
+      <p><strong>Buy the composite ticket on Saturday.</strong> It covers eight monuments and runs two days — Saturday and Sunday. Amer, Nahargarh, Hawa Mahal, Jantar Mantar, Albert Hall and Isarlat all sit inside it. Monday's plan is deliberately built from things that don't need it.</p>
+      <p><strong>Book the room from Friday night.</strong> You arrive off a train at dawn on Saturday. Paying for the night you spent moving is what buys a room to walk into rather than four people in a lobby. It's ₹900 for the room and the best ₹225 a head on this page.</p>
+    </div>
+    <div class="call rise d3" data-p="2" style="margin-top:26px;max-width:var(--measure)">
+      <h4>Two things about these two days</h4>
+      <p><strong>The composite ticket covers exactly your window.</strong> Buy it at Amer on Sunday morning and its two-day validity runs Sunday and Monday — Amer, Nahargarh, Hawa Mahal, Jantar Mantar, Albert Hall and Isarlat, all inside it, with nothing wasted.</p>
+      <p><strong>Book the room from Saturday night.</strong> You arrive off a train at dawn on Sunday. Paying for the night you spent moving is what buys a room to walk into. On this plan it matters more than on Plan 1 — you go straight from the platform into the only fort day you get.</p>
     </div>
   </div>
 </div>
@@ -1052,34 +1294,34 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
   <div class="frame">
     <div class="cascade">
 
-      <!-- DAY 3 -->
+      <!-- JAIPUR A — arrival + Amer ridge, both plans, different date -->
       <article class="day rise"><div class="bezel"><div class="core">
         <div class="day-top">
-          <span class="day-chip">DAY 03</span>
+          <span class="day-chip" data-p="1">DAY 03</span><span class="day-chip" data-p="2">DAY 04</span>
           <h3>In at dawn, then the Amer ridge</h3>
-          <span class="day-when">Sat 19 Sep</span>
+          <span class="day-when" data-p="1">Sat 19 Sep</span><span class="day-when" data-p="2">Sun 20 Sep</span>
         </div>
         <div class="day-body">
 
           <div class="slot" data-m="shoe bal spl">
             <time>~05:30</time>
             <div><h4>Off <span class="n">12982</span> at Jaipur Junction</h4><p>Auto to MI Road, ₹150 for four, ten minutes. If the ticket turned out to be to Khatipura it's twenty-five minutes and ₹300 — check before you sleep, not after you wake.</p>
-              <div class="alt"><strong>Instead</strong>On the day-train option you arrive 13:35 and this whole morning becomes an afternoon: Amer at 15:00, Nahargarh for sunset, Jaigarh moved to Monday.</div>
+              <div class="alt"><strong>Instead</strong>On the day-train option you arrive 13:35 and this whole morning becomes an afternoon: Amer at 15:00, Nahargarh for sunset, Jaigarh dropped.</div>
             </div>
             <span class="rs">₹40</span>
           </div>
 
           <div class="slot" data-m="bal spl">
             <time>06:15</time>
-            <div><h4>Check in, shower, eat properly</h4><p>The room is yours because you paid for Friday night. Ninety minutes to become people again. Ask the night before and most MI Road places will do eggs and toast this early.</p>
-              <div class="alt"><strong>Alternates</strong>Sahu Chai for a ₹60 breakfast on the way out · Rawat Kachori opens by 07:00 if you want to bring Sunday's kachori forward.</div>
+            <div><h4>Check in, shower, eat properly</h4><p>The room is yours because you paid for the night before. Ninety minutes to become people again. Ask the night before and most MI Road places will do eggs and toast this early.</p>
+              <div class="alt"><strong>Alternates</strong>Sahu Chai for a ₹60 breakfast on the way out · Rawat Kachori opens by 07:00 if you want tomorrow's kachori today.</div>
             </div>
             <span class="rs">₹150</span>
           </div>
 
           <div class="slot" data-m="shoe">
             <time>06:15</time>
-            <div><h4>Cloakroom at the station, straight out to Amer</h4><p>Skip the Friday-night booking. Bags into the station cloakroom at ₹30 each, breakfast at a stall, and be at the stepwell for eight. Check in at two in the afternoon instead.</p>
+            <div><h4>Cloakroom at the station, straight out to Amer</h4><p>Skip the held booking. Bags into the station cloakroom at ₹30 each, breakfast at a stall, and be at the stepwell for eight. Check in at two in the afternoon instead.</p>
               <div class="alt"><strong>Worth the upgrade?</strong>₹225 a head buys a shower and a bed before a fort day. After a 00:25 boarding, most people should take it.</div>
             </div>
             <span class="rs">₹90</span>
@@ -1087,7 +1329,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-w="dry" data-m="shoe bal spl">
             <time>08:00</time>
-            <div><h4>Panna Meena ka Kund<span class="pill">Photo</span></h4><p>The symmetrical stepwell five minutes from Amer's gate. Get there before the fort opens and even on a Saturday you'll have it nearly to yourself. Free, and the best photograph of the trip.</p>
+            <div><h4>Panna Meena ka Kund<span class="pill">Photo</span></h4><p>The symmetrical stepwell five minutes from Amer's gate. Get there before the fort opens and even on a weekend you'll have it nearly to yourself. Free, and the best photograph of the trip.</p>
               <div class="alt"><strong>Alternates</strong>Sagar Lake behind Amer, emptier still · Anokhi Museum of Hand Printing in a restored haveli nearby, but it opens 10:30.</div>
             </div>
             <span class="rs">Free</span>
@@ -1095,7 +1337,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-m="shoe bal spl">
             <time>08:45</time>
-            <div><h4>Amer Fort, at opening<span class="pill">Fort</span></h4><p>Buy the composite ticket here — it starts its two-day clock today. Then the Sheesh Mahal's mirror ceiling, Ganesh Pol, and the Sukh Niwas water channel that predates air conditioning by three centuries. Two and a half hours. Walk up from Chand Pol and skip the elephant rides. It's a Saturday, so do not drift in at 11:00.</p>
+            <div><h4>Amer Fort, at opening<span class="pill">Fort</span></h4><p>Buy the composite ticket here — it starts its two-day clock today. Then the Sheesh Mahal's mirror ceiling, Ganesh Pol, and the Sukh Niwas water channel that predates air conditioning by three centuries. Two and a half hours. Walk up from Chand Pol and skip the elephant rides. It's a weekend, so do not drift in at 11:00.</p>
               <div class="alt"><strong>Alternates</strong>Add the ₹600 official guide split four ways and the fort stops being a nice building and becomes a story · the 19:30 sound-and-light show instead, ₹295.</div>
             </div>
             <span class="rs">₹600</span>
@@ -1104,7 +1346,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <div class="slot" data-m="bal spl">
             <time>11:30</time>
             <div><h4>Jaigarh Fort</h4><p>Ten minutes uphill from Amer, holding Jaivana — the largest wheeled cannon ever cast, fired exactly once. Vastly emptier than Amer and the views are better.</p>
-              <div class="alt"><strong>Alternates</strong>Push it to Monday morning, which is otherwise light · walk the fortified passage connecting Amer to Jaigarh if the legs are up for it after a night train.</div>
+              <div class="alt"><strong>Alternates</strong><span data-p="1">Push it to Monday morning, which is otherwise light</span><span data-p="2">Drop it — on this plan there is no spare morning to move it into</span> · walk the fortified passage connecting Amer to Jaigarh if the legs are up for it after a night train.</div>
             </div>
             <span class="rs">₹100</span>
           </div>
@@ -1135,7 +1377,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-m="shoe bal spl">
             <time>15:30</time>
-            <div><h4>Jal Mahal, then an hour horizontal</h4><p>Five minutes on the Man Sagar causeway on the way back into town. You cannot go inside; you do not need to. Then go and lie down — you boarded a train at half past midnight and there is a sunset to be awake for.</p>
+            <div><h4>Jal Mahal, then an hour horizontal</h4><p>Five minutes on the Man Sagar causeway on the way back into town. You cannot go inside; you do not need to. Then go and lie down — you boarded a train at half past midnight and there's a sunset to be awake for.</p>
               <div class="alt"><strong>Alternates</strong>Gaitor ki Chhatriyan, the royal cenotaphs, ₹30 and almost always empty · Kanak Vrindavan garden opposite.</div>
             </div>
             <span class="rs">Free</span>
@@ -1144,7 +1386,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <div class="slot" data-w="dry" data-m="shoe bal spl">
             <time>18:00</time>
             <div><h4>Nahargarh sunset from the western bastion</h4><p>The entire pink grid goes gold from up here. Padao is the restaurant on the wall — go for the view, eat later. On the composite ticket.</p>
-              <div class="alt"><strong>Alternates</strong>The Charan Mandir steps for the same view without a ticket · Jaigarh at sunset if you'd rather do Nahargarh on Sunday.</div>
+              <div class="alt"><strong>Alternates</strong>The Charan Mandir steps for the same view without a ticket · Jaigarh at sunset if you'd rather see Nahargarh tomorrow.</div>
             </div>
             <span class="rs">Composite</span>
           </div>
@@ -1176,8 +1418,8 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
         </div>
       </div></div></article>
 
-      <!-- DAY 4 -->
-      <article class="day rise"><div class="bezel"><div class="core">
+      <!-- JAIPUR B — PLAN 1: relaxed walled city on Sunday -->
+      <article class="day rise" data-p="1"><div class="bezel"><div class="core">
         <div class="day-top">
           <span class="day-chip">DAY 04</span>
           <h3>The walled city, on foot</h3>
@@ -1195,7 +1437,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-m="shoe bal spl">
             <time>09:15</time>
-            <div><h4>Hawa Mahal<span class="pill">Photo</span></h4><p>Shoot the 953-window façade from Wind View Café across the road with a chai in hand, then go inside by the rear entrance for the ramps and the coloured light. Last day of the composite ticket — use it hard today.</p>
+            <div><h4>Hawa Mahal<span class="pill">Photo</span></h4><p>Shoot the 953-window façade from Wind View Café across the road with a chai in hand, then go inside by the rear entrance for the ramps and the coloured light. Last day of the composite ticket — use it hard.</p>
               <div class="alt"><strong>Alternates</strong>Tattoo Cafe rooftop for the same angle and better food · exterior only, which is what most people should do.</div>
             </div>
             <span class="rs">Composite</span>
@@ -1203,7 +1445,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-m="bal spl">
             <time>10:30</time>
-            <div><h4>Jantar Mantar, with a guide</h4><p>Jai Singh II's stone observatory. The Samrat Yantra sundial is 27 m tall and accurate to two seconds. Take the guide — without one it is a field of confusing shapes.</p>
+            <div><h4>Jantar Mantar, with a guide</h4><p>Jai Singh II's stone observatory. The Samrat Yantra sundial is 27 m tall and accurate to two seconds. Take the guide — without one it's a field of confusing shapes.</p>
               <div class="alt"><strong>Alternates</strong>The ₹200 audio guide instead of a human · skip it if nobody likes astronomy and put the hour into City Palace.</div>
             </div>
             <span class="rs">₹125</span>
@@ -1251,7 +1493,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-m="shoe bal">
             <time>16:00</time>
-            <div><h4>Albert Hall Museum</h4><p>An Indo-Saracenic pile in Ram Niwas Garden holding an actual Egyptian mummy, Persian carpets and Rajput arms. Free on the composite ticket, which expires at the end of today — this is your last chance to get value out of it.</p>
+            <div><h4>Albert Hall Museum</h4><p>An Indo-Saracenic pile in Ram Niwas Garden holding an actual Egyptian mummy, Persian carpets and Rajput arms. Free on the composite ticket, which expires at the end of today — last chance to get value out of it.</p>
               <div class="alt"><strong>Alternates</strong>Jawahar Kala Kendra for architecture and exhibitions, free · Amrapali Museum of jewellery ₹500 · Central Park's flag walk at dusk.</div>
             </div>
             <span class="rs">Composite</span>
@@ -1276,8 +1518,8 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
         </div>
       </div></div></article>
 
-      <!-- DAY 5 -->
-      <article class="day rise"><div class="bezel"><div class="core">
+      <!-- JAIPUR C — PLAN 1: slow Monday + departures -->
+      <article class="day rise" data-p="1"><div class="bezel"><div class="core">
         <div class="day-top">
           <span class="day-chip">DAY 05</span>
           <h3>A slow morning, then everyone leaves</h3>
@@ -1288,22 +1530,22 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <div class="slot" data-m="shoe bal spl">
             <time>09:00</time>
             <div><h4>Breakfast without an alarm</h4><p>First morning of the trip with nothing booked before noon. Peacock rooftop at Pearl Palace, or Curious Life Coffee in C-Scheme if anyone wants a flat white before a flight.</p>
-              <div class="alt"><strong>Alternates</strong>Jaigarh Fort at 09:30 if you skipped it Saturday — ₹100, back by 13:00, and it's the one thing on the ridge that doesn't need the expired composite ticket.</div>
+              <div class="alt"><strong>Alternates</strong>Jaigarh Fort at 09:30 if you skipped it on Saturday — ₹100, back by 13:00, and the one thing on the ridge that doesn't need the expired composite ticket.</div>
             </div>
             <span class="rs">₹250</span>
           </div>
 
           <div class="slot" data-m="shoe bal spl">
             <time>11:00</time>
-            <div><h4>Check out, bags behind the desk</h4><p>Every hotel on MI Road will hold four bags for the day. You are not coming back this way — Patrika Gate at 15:30 is on the airport road, and Jaipur Junction is the other direction.</p>
-              <div class="alt"><strong>Alternates</strong>Keep the room until 15:00 for a half-day charge of about ₹450, which four people sharing two rooms may well be worth it on a departure day · station cloakroom ₹30 a bag.</div>
+            <div><h4>Check out, bags behind the desk</h4><p>Every hotel on MI Road will hold four bags for the day. You're not coming back this way — Patrika Gate at 15:30 is on the airport road, and Jaipur Junction is the other direction.</p>
+              <div class="alt"><strong>Alternates</strong>Keep the room until 15:00 for a half-day charge of about ₹450, which on a departure day four people sharing two rooms may well want · station cloakroom ₹30 a bag.</div>
             </div>
             <span class="rs">Free</span>
           </div>
 
           <div class="slot" data-m="shoe bal spl">
             <time>11:45</time>
-            <div><h4>Johari and Bapu Bazaar, properly this time</h4><p>Three hours instead of one. Mojris, block-printed cotton, blue pottery, lac bangles in Tripolia. This is why having the Monday matters — you're not shopping against a clock.</p>
+            <div><h4>Johari and Bapu Bazaar, properly</h4><p>Three hours instead of one. Mojris, block-printed cotton, blue pottery, lac bangles in Tripolia. This is why the Monday matters — you're not shopping against a clock.</p>
               <div class="alt"><strong>Alternates</strong>Anokhi in C-Scheme for fixed prices and better quality, roughly double · Kripal Kumbh for real blue pottery from the family that revived it · Jaipur Modern for design objects.</div>
             </div>
             <span class="rs">—</span>
@@ -1327,16 +1569,16 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
           <div class="slot" data-m="bal spl">
             <time>16:45</time>
-            <div><h4>Delhi three — to Jaipur Junction for <span class="n">12016</span></h4><p>The Ajmer Shatabdi comes through Jaipur around <strong>17:35</strong> and reaches New Delhi at <strong>22:40</strong>. Five minutes' halt, so be on the platform early. Chair car, catering included, and you're home at a reasonable hour with a Tuesday to recover.</p>
-              <div class="alt"><strong>Alternates</strong>Read the departures matrix below — <span class="n">15716</span> is the other train you asked about and it has a real catch.</div>
+            <div><h4>Delhi three — to Jaipur Junction for <span class="n">12016</span></h4><p>The Ajmer Shatabdi comes through Jaipur around <strong>17:35</strong> and reaches New Delhi at <strong>22:40</strong>. Five minutes' halt, so be on the platform early. Chair car, catering included, home at a reasonable hour with a Tuesday to recover.</p>
+              <div class="alt"><strong>Alternates</strong>The departures matrix below has all four options, including <span class="n">15716</span> and its catch.</div>
             </div>
             <span class="rs">₹1,100</span>
           </div>
 
           <div class="slot" data-m="shoe">
             <time>13:15</time>
-            <div><h4>Delhi three — <span class="n">15716</span> Garib Nawaz Express</h4><p>Departs Jaipur at <strong>14:00</strong>. Cheapest way home, and it does run on Mondays — but it costs you the entire afternoon. If you take this, move the bazaar to the morning and drop Patrika Gate.</p>
-              <div class="alt"><strong>Worth the upgrade?</strong>The Shatabdi at 17:35 costs about ₹800 more and buys back three and a half hours of your last day. On a five-day trip that is not a close call.</div>
+            <div><h4>Delhi three — <span class="n">15716</span> Garib Nawaz Express</h4><p>Departs Jaipur at <strong>14:00</strong>. Cheapest way home, and it does run Mondays — but it costs the entire afternoon. If you take this, move the bazaar to the morning and drop Patrika Gate.</p>
+              <div class="alt"><strong>Worth the upgrade?</strong>The Shatabdi at 17:35 costs about ₹800 more and buys back three and a half hours of your last day. Not a close call.</div>
             </div>
             <span class="rs">₹300</span>
           </div>
@@ -1344,15 +1586,123 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <div class="slot" data-m="shoe bal spl">
             <time>16:45</time>
             <div><h4>She — to Terminal 2</h4><p>Fifteen minutes from Jawahar Circle. At the counter by 17:15 for a 19:00 departure. Comfortable, not tight, and the two of you leave within an hour of each other.</p>
-              <div class="alt"><strong>Alternates</strong>City bus to the airport ₹30 · a later flight is easy on a Monday if she wants the extra hour in the bazaar.</div>
+              <div class="alt"><strong>Alternates</strong>City bus to the airport ₹30 · a later flight is easy on a Monday if she wants an extra hour in the bazaar.</div>
             </div>
             <span class="rs">₹250</span>
           </div>
 
           <div class="slot" data-m="shoe bal spl">
             <time>19:00</time>
-            <div><h4>JAI → BLR, nonstop</h4><p>Two and a half hours, into Bengaluru around 21:30. Monday evening fares on this route usually undercut the Sunday ones, so this day of the week is quietly working in her favour.</p>
+            <div><h4>JAI → BLR, nonstop</h4><p>Two and a half hours, into Bengaluru around 21:30. Monday evening fares on this route usually undercut the Sunday ones, so the day of the week is quietly working in her favour.</p>
               <div class="alt"><strong>Alternates</strong>One-stop via Delhi or Mumbai for about ₹1,600 less and a small-hours arrival · the spare fourth leave day exists precisely so a delay here isn't a crisis.</div>
+            </div>
+            <span class="rs">₹6,200</span>
+          </div>
+
+        </div>
+      </div></div></article>
+
+      <!-- JAIPUR D — PLAN 2: compressed walled city + departures -->
+      <article class="day rise" data-p="2"><div class="bezel"><div class="core">
+        <div class="day-top">
+          <span class="day-chip">DAY 05</span>
+          <h3>The walled city against a clock, then out</h3>
+          <span class="day-when">Mon 21 Sep</span>
+        </div>
+        <div class="day-body">
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>07:30</time>
+            <div><h4>Check out first, then breakfast</h4><p>Bags behind the desk before you eat, not after. On this plan the whole day is one moving line from the hotel to a departure board and you never come back.</p>
+              <div class="alt"><strong>Alternates</strong>Keep the room until 15:00 for about ₹450 and shower before the flight — on a compressed day with a 19:00 departure, genuinely worth it.</div>
+            </div>
+            <span class="rs">Free</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>08:00</time>
+            <div><h4>Rawat Kachori, Station Road</h4><p>The pyaaz kachori every other kachori in Jaipur is measured against. ₹40. Get the mawa kachori too, and eat it walking — today you eat walking.</p>
+              <div class="alt"><strong>Alternates</strong>Samrat near Chandpole · Sahu Chai and a bun maska for something lighter.</div>
+            </div>
+            <span class="rs">₹100</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>09:00</time>
+            <div><h4>Hawa Mahal<span class="pill">Photo</span></h4><p>Shoot the façade from Wind View Café across the road, then inside by the rear entrance for the ramps and the coloured light. Composite ticket, second and final day.</p>
+              <div class="alt"><strong>Alternates</strong>Exterior only and save forty minutes, which on this plan is a real saving · Tattoo Cafe rooftop for the same angle.</div>
+            </div>
+            <span class="rs">Composite</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>10:15</time>
+            <div><h4>Jantar Mantar</h4><p>Jai Singh II's stone observatory — the Samrat Yantra is 27 m tall and accurate to two seconds. Take the shared guide if you're taking one anywhere; without it this is a field of confusing shapes and you don't have time to work them out.</p>
+              <div class="alt"><strong>Alternates</strong>The ₹200 audio guide · skip it and give the time to City Palace, which is the call if nobody in the group likes astronomy.</div>
+            </div>
+            <span class="rs">₹125</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>11:30</time>
+            <div><h4>City Palace, Jaipur</h4><p>Chandra Mahal, the two 4,000-litre silver urns, and the four painted seasonal doorways of Pritam Niwas Chowk. Not on the composite ticket, and worth the extra anyway.</p>
+              <div class="alt"><strong>Alternates</strong>Courtyards only, skip the museum, save thirty minutes · Isarlat on the composite ticket instead, for the rooftop view and nothing else.</div>
+            </div>
+            <span class="rs">₹300</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>13:00</time>
+            <div><h4>Thali at LMB, Johari Bazaar</h4><p>Trading since 1727, pure vegetarian, and the paneer ghewar afterwards is the actual reason to come. It sits inside the bazaar you're about to shop, which on this timetable is the entire point.</p>
+              <div class="alt"><strong>Alternates</strong>Rawat's dining hall for a ₹280 thali and twenty minutes saved · Handi if the group wants mutton before a flight.</div>
+            </div>
+            <span class="rs">₹450</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>14:15</time>
+            <div><h4>Johari and Bapu Bazaar — hard stop at 15:15</h4><p>One hour, not three. Mojris, block print, lac bangles. Set an actual alarm; this is the slot that eats flights.</p>
+              <div class="alt"><strong>Alternates</strong>Anokhi in C-Scheme for fixed prices, no haggling and much faster — on a compressed day that's a feature · skip shopping entirely and take Albert Hall on the composite ticket instead.</div>
+            </div>
+            <span class="rs">—</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>15:45</time>
+            <div><h4>Patrika Gate, Jawahar Circle<span class="pill">Photo</span></h4><p>Every arch a different district of Rajasthan. Fifteen minutes, and it sits 4 km from the airport — the only sight you can take with bags already in the boot. Last frame of the trip.</p>
+              <div class="alt"><strong>Alternates</strong>Drop it if the bazaar overran. On this plan it's the first thing to go.</div>
+            </div>
+            <span class="rs">Free</span>
+          </div>
+
+          <div class="slot" data-m="bal spl">
+            <time>16:30</time>
+            <div><h4>Delhi three — to Jaipur Junction for <span class="n">12016</span></h4><p>The Ajmer Shatabdi comes through around <strong>17:35</strong> and reaches New Delhi at <strong>22:40</strong>. Five minutes' halt, so be on the platform early.</p>
+              <div class="alt"><strong>Alternates</strong>See the departures matrix below. On this plan <span class="n">15716</span> at 14:00 would cut the walled city in half — don't.</div>
+            </div>
+            <span class="rs">₹1,100</span>
+          </div>
+
+          <div class="slot" data-m="shoe">
+            <time>13:15</time>
+            <div><h4>Delhi three — <span class="n">15716</span> Garib Nawaz Express</h4><p>Departs Jaipur <strong>14:00</strong>. On Plan 2 this means abandoning City Palace, LMB and the bazaar. It is the cheapest ticket and by far the most expensive decision on this page.</p>
+              <div class="alt"><strong>Worth the upgrade?</strong>The Shatabdi is ₹800 more and buys back the entire second half of your only walled-city day. On this plan it isn't a choice.</div>
+            </div>
+            <span class="rs">₹300</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>16:30</time>
+            <div><h4>She — to Terminal 2</h4><p>Fifteen minutes from Jawahar Circle. At the counter by 17:15 for a 19:00 departure.</p>
+              <div class="alt"><strong>Alternates</strong>City bus ₹30 · a later flight is easy on a Monday and would give this compressed day some slack.</div>
+            </div>
+            <span class="rs">₹250</span>
+          </div>
+
+          <div class="slot" data-m="shoe bal spl">
+            <time>19:00</time>
+            <div><h4>JAI → BLR, nonstop</h4><p>Two and a half hours, into Bengaluru around 21:30. Monday evening fares usually undercut the Sunday ones.</p>
+              <div class="alt"><strong>Alternates</strong>One-stop via Delhi or Mumbai for about ₹1,600 less and a small-hours arrival · the spare fourth leave day exists so a delay here isn't a crisis.</div>
             </div>
             <span class="rs">₹6,200</span>
           </div>
@@ -1366,12 +1716,12 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
       <div class="split-sticky rise">
         <span class="badge">Monday, going home</span>
         <h3>Jaipur to Delhi,<br>four ways.</h3>
-        <p style="color:var(--ink-2);font-size:15px;margin-top:14px">Both trains you named are here. The gap between them is three and a half hours of your last day, which is worth more than the fare difference.</p>
+        <p style="color:var(--ink-2);font-size:15px;margin-top:14px">Both trains you named are here, and the same in either plan. The gap between them is three and a half hours of your last day, which is worth more than the fare difference.</p>
       </div>
       <div class="matrix rise d1">
-        <div class="opt pick"><span class="opt-rank">01</span><div><h4><span class="n">12016</span> Ajmer Shatabdi</h4><p>Jaipur ~<strong>17:35</strong> → New Delhi <strong>22:40</strong>. Daily, chair car, meals included. Leaves late enough to keep the whole day and lands early enough for a Tuesday.</p></div><span class="rs">₹1,100<small>CC</small></span></div>
-        <div class="opt"><span class="opt-rank">02</span><div><h4>Double Decker / Delhi intercity</h4><p>Late-afternoon chair car services run this leg in about 4 h 45. Cheaper than the Shatabdi, no catering, and it leaves earlier — a middle option if the fare matters more than the hour.</p></div><span class="rs">₹500<small>CC</small></span></div>
-        <div class="opt"><span class="opt-rank">03</span><div><h4><span class="n">15716</span> Garib Nawaz Express</h4><p>Jaipur <strong>14:00</strong> → Old Delhi. Runs Monday, Tuesday and Thursday, so the 21st is fine. But a 14:00 departure ends the trip at lunchtime and drops you at Old Delhi rather than New Delhi. Cheapest and by some distance the most expensive in time.</p></div><span class="rs">₹300<small>sleeper</small></span></div>
+        <div class="opt pick"><span class="opt-rank">01</span><div><h4><span class="n">12016</span> Ajmer Shatabdi</h4><p>Jaipur ~<strong>17:35</strong> → New Delhi <strong>22:40</strong>. Daily, chair car, meals included. Late enough to keep the whole day, early enough in to leave you a Tuesday.</p></div><span class="rs">₹1,100<small>CC</small></span></div>
+        <div class="opt"><span class="opt-rank">02</span><div><h4>Double Decker / Delhi intercity</h4><p>Late-afternoon chair car services run this leg in about 4 h 45. Cheaper than the Shatabdi, no catering, and it leaves earlier — the middle option if the fare matters more than the hour.</p></div><span class="rs">₹500<small>CC</small></span></div>
+        <div class="opt"><span class="opt-rank">03</span><div><h4><span class="n">15716</span> Garib Nawaz Express</h4><p>Jaipur <strong>14:00</strong> → Old Delhi. Runs Monday, Tuesday and Thursday, so the 21st is fine. But a 14:00 departure ends the trip at lunchtime and drops you at Old Delhi rather than New Delhi. Cheapest, and by some distance the most expensive in time.</p></div><span class="rs">₹300<small>sleeper</small></span></div>
         <div class="opt"><span class="opt-rank">04</span><div><h4>Overnight Volvo from Sindhi Camp</h4><p>Departs ~22:00, into Delhi around 05:00. Buys the entire evening in Jaipur and costs you Tuesday morning. Books until the day of travel, unlike everything above it.</p></div><span class="rs">₹800<small>8 h, night</small></span></div>
       </div>
     </div>
@@ -1409,7 +1759,9 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
     <div class="split-sticky rise">
       <span class="badge">Where to sleep</span>
       <h2>Five room-nights,<br>two of them<br>on a train.</h2>
-      <p style="color:var(--ink-2);font-size:15px;margin-top:16px;max-width:38ch">Udaipur Thursday and Friday — the Friday one kept until 23:30 for the 00:25 train. Jaipur Friday, Saturday and Sunday, the Friday booked purely so the room is yours at dawn. Two rooms, twin sharing, about ₹900 a head a night.</p>
+      <p style="color:var(--ink-2);font-size:15px;margin-top:16px;max-width:38ch" data-p="1">Udaipur Thursday and Friday, the Friday kept until 23:30 for the 00:25 train. Jaipur Friday, Saturday and Sunday, the Friday booked purely so the room is yours at dawn.</p>
+      <p style="color:var(--ink-2);font-size:15px;margin-top:16px;max-width:38ch" data-p="2">Udaipur Thursday, Friday and Saturday, the Saturday kept until 23:30 for the 00:25 train. Jaipur Saturday and Sunday, the Saturday booked purely so the room is yours at dawn.</p>
+      <p style="color:var(--ink-2);font-size:15px;margin-top:14px;max-width:38ch">Either way it's five room-nights across two rooms, twin sharing, about ₹900 a head a night.</p>
     </div>
     <div class="duo rise d1">
       <div class="bezel"><div class="core">
@@ -1420,7 +1772,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <li><strong>Dream Heaven</strong> — Hanuman Ghat side, the classic backpacker view at ₹1,200.</li>
           <li><strong>Zostel Udaipur</strong> — ₹700 dorm beds if two of you don't mind.</li>
           <li><strong>Splurge:</strong> Amet Haveli at ₹9,000, which is Ambrai's own hotel.</li>
-          <li><strong>Ask when you book:</strong> a 23:30 Friday checkout for a 00:25 train. Nobody refuses this; nobody offers it either.</li>
+          <li><strong>Ask when you book:</strong> a 23:30 checkout on your last night, for the 00:25 train. Nobody refuses this; nobody offers it either.</li>
         </ul>
       </div></div>
       <div class="bezel"><div class="core">
@@ -1431,7 +1783,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           <li><strong>Hotel Arya Niwas</strong> — quiet, garden, no-nonsense, ₹2,600.</li>
           <li><strong>Zostel Jaipur</strong> — ₹650 dorm, ten minutes from Bapu Bazaar.</li>
           <li><strong>Splurge:</strong> Samode Haveli at ₹14,000 if the trip is also an occasion.</li>
-          <li><strong>Say this when booking:</strong> arriving around 05:30 Saturday off the train, paying for Friday night. Get it confirmed in writing.</li>
+          <li><strong>Say this when booking:</strong> arriving around 05:30 off the train, paying for the night before. Get it confirmed in writing.</li>
         </ul>
       </div></div>
     </div>
@@ -1444,7 +1796,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
     <div class="sec-head narrow rise">
       <span class="badge">The actual numbers</span>
       <h2>Same trip, two very different bills.</h2>
-      <p class="lede">Per person, in rupees, at September rates. Change the mode on the deck above and this table recosts. The entire Delhi–Bengaluru gap is two air tickets — everything on the ground is identical.</p>
+      <p class="lede">Per person, in rupees, at September rates. Change plan or mode on the deck above and this table recosts. The entire Delhi–Bengaluru gap is two air tickets — everything on the ground is identical.</p>
     </div>
 
     <div class="ledger rise d1">
@@ -1458,17 +1810,17 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
     <div style="margin-top:28px;max-width:var(--measure)">
       <div class="call rise">
-        <h4>The extra day is nearly free</h4>
-        <p>Running to Monday instead of Sunday adds one Jaipur night and one day of food — about ₹1,400 a head — and costs her one more day of leave than a weekend-only trip would. In exchange the last day stops being a sprint against a departure board. Bapu Bazaar gets three hours instead of one, and there's a spare morning for Jaigarh if Saturday overran.</p>
+        <h4>Plan 2 costs about ₹1,400 a head more</h4>
+        <p>The difference is one day trip. Kumbhalgarh and Ranakpur are 200 km round from Udaipur and the shared cab is ₹4,000–4,800 for the car, plus a ₹40 fort ticket and a ₹200 temple ticket. Everything else — five room-nights, five days of food, three trains, two flights — is identical between the plans.</p>
       </div>
       <div class="call rise d1">
         <h4>Straight talk on the Bengaluru budget</h4>
-        <p>Balanced puts the Delhi three at ₹18,550 and her at ₹29,550 — hers is inside the ₹20–30k band by about four hundred rupees, which is not margin. Splurge takes her near ₹44,000.</p>
-        <p>Two fixes that stack: book both air legs this week to land nearer ₹11,000 combined instead of ₹13,000, and skip the Friday-night Jaipur booking in favour of the station cloakroom. That's roughly ₹26,500 and gives her real headroom for the zipline or Chokhi Dhani.</p>
+        <p>Plan 1 balanced puts her at ₹29,550 — inside the ₹20–30k band by about four hundred rupees, which is not margin. Plan 2 puts her at ₹30,950, just outside it.</p>
+        <p>Two fixes that stack and cover either plan: book both air legs this week to land nearer ₹11,000 combined instead of ₹13,000, and take the station cloakroom instead of the held room on arrival morning. That's roughly ₹26,500 on Plan 1 and ₹27,900 on Plan 2, with real headroom for the zipline or Chokhi Dhani.</p>
       </div>
       <div class="call rise d2">
         <h4>What these numbers are</h4>
-        <p>Train timings for <span class="n">20473</span>, <span class="n">12982</span>, <span class="n">19666</span>, <span class="n">12016</span> and <span class="n">15716</span> were checked against current published timetables. Fares, air bands and entry fees are published rates, not live inventory — treat them as good to within about 15%, and reconfirm every timing on the PNR before you travel.</p>
+        <p>Timings for <span class="n">20473</span>, <span class="n">12982</span>, <span class="n">19666</span>, <span class="n">12016</span> and <span class="n">15716</span> were checked against current published timetables. Fares, air bands and entry fees are published rates, not live inventory — treat them as good to within about 15%, and reconfirm every timing on the PNR before you travel.</p>
       </div>
     </div>
   </div>
@@ -1480,23 +1832,28 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
     <div class="split-sticky rise">
       <span class="badge">Do these now</span>
       <h2>Booking order,<br>most urgent<br>first.</h2>
-      <p style="color:var(--ink-2);font-size:15px;margin-top:16px;max-width:38ch">Reservations open exactly 60 days out. All three trains run full in September, and <span class="n">12982</span> has only a ten-minute halt at Udaipur, which tells you it isn't originating there — seats go early.</p>
+      <p style="color:var(--ink-2);font-size:15px;margin-top:16px;max-width:38ch">Reservations open exactly 60 days out and all three trains run full in September. Decide Plan 1 or Plan 2 before you touch <span class="n">12982</span> — it's the only ticket whose date depends on the answer.</p>
     </div>
     <div class="rise d1">
       <div class="bezel"><div class="core" style="padding-block:14px">
         <ul class="todo">
           <li><span>Confirm a <strong>morning BLR→UDR nonstop runs on Thu 17 Sep</strong> — the route is not daily</span><span class="due">today</span></li>
+          <li><span>Pick Plan 1 or Plan 2 — it sets the <span class="n">12982</span> date and nothing else</span><span class="due">today</span></li>
           <li><span>Book both air legs: BLR→UDR Thu morning, <strong>JAI→BLR 19:00 Mon 21</strong></span><span class="due">this week</span></li>
           <li><span>Her leave: Thu 17, Fri 18, Mon 21 — and hold Tue 22 as buffer</span><span class="due">this week</span></li>
           <li><span><span class="n">20473</span> Chetak Express, Wed 16, Delhi Sarai Rohilla 19:40, 3A ×3</span><span class="due">this week</span></li>
-          <li><span><span class="n">12982</span> Udaipur City 00:25 on the night of Fri 18 — <strong>book it dated Sat 19</strong></span><span class="due">this week</span></li>
-          <li><span><span class="n">12016</span> Ajmer Shatabdi from Jaipur, Mon 21, ~17:35, CC ×3</span><span class="due">this week</span></li>
+          <li data-p="1"><span><span class="n">12982</span> Udaipur City 00:25 — <strong>book it dated Sat 19</strong></span><span class="due">this week</span></li>
+          <li data-p="2"><span><span class="n">12982</span> Udaipur City 00:25 — <strong>book it dated Sun 20</strong></span><span class="due">this week</span></li>
+          <li><span><span class="n">12016</span> Ajmer Shatabdi from Jaipur, Mon 21, ~17:35, CC ×4</span><span class="due">this week</span></li>
           <li><span>Check whether <span class="n">12982</span> is ticketed to Jaipur Jn or Khatipura</span><span class="due">at booking</span></li>
-          <li><span>Jaipur room <strong>from Friday night</strong>, so it's yours at 05:30 Saturday</span><span class="due">2 weeks out</span></li>
-          <li><span>Udaipur room, Thu and Fri, with a 23:30 Friday checkout agreed</span><span class="due">2 weeks out</span></li>
+          <li data-p="1"><span>Jaipur room <strong>from Friday night</strong>, yours at 05:30 Saturday</span><span class="due">2 weeks out</span></li>
+          <li data-p="2"><span>Jaipur room <strong>from Saturday night</strong>, yours at 05:30 Sunday</span><span class="due">2 weeks out</span></li>
+          <li data-p="1"><span>Udaipur room, Thu and Fri, with a 23:30 Friday checkout agreed</span><span class="due">2 weeks out</span></li>
+          <li data-p="2"><span>Udaipur room, Thu to Sat, with a 23:30 Saturday checkout agreed</span><span class="due">2 weeks out</span></li>
+          <li data-p="2"><span>Kumbhalgarh + Ranakpur cab for Sat 19 — quote in writing</span><span class="due">1 week out</span></li>
           <li><span>Ambrai table for four, Thu 17 Sep, 20:30</span><span class="due">1 week out</span></li>
-          <li><span>Flying Fox zipline slot, Sun 20 Sep afternoon</span><span class="due">1 week out</span></li>
-          <li><span>Jaipur composite ticket — buy at Amer on Saturday, it runs two days</span><span class="due">on arrival</span></li>
+          <li data-p="1"><span>Flying Fox zipline slot, Sun 20 Sep afternoon</span><span class="due">1 week out</span></li>
+          <li><span>Jaipur composite ticket — buy it at Amer on arrival day, it runs two days</span><span class="due">on arrival</span></li>
         </ul>
       </div></div>
 
@@ -1510,6 +1867,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
             <li>A chain and lock for bags on the 3A berths</li>
             <li>Powerbank — 3A sockets are shared and often dead</li>
             <li>Scarf or dupatta for temples and sun</li>
+            <li data-p="2">Socks. Ranakpur is barefoot-only and the marble gets hot</li>
             <li>Repellent — full lakes, September, do the maths</li>
             <li>Cash. Boat touts and station autos are not UPI-first</li>
           </ul>
@@ -1523,6 +1881,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
             <li>The daytime Pichola boat if the sunset slot is free</li>
             <li>Hotels on the Udaipur bypass. Old city or don't bother</li>
             <li><span class="n">15716</span> unless ₹800 matters more than half your last day</li>
+            <li data-p="2">Leather belts and bags at Ranakpur — they're refused at the door</li>
             <li>The four fake Lassiwalas next to the real one on MI Road</li>
           </ul>
         </div></div>
@@ -1533,7 +1892,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
 <footer>
   <div class="frame">
-    <p><b>Lake to Sandstone</b><br>Udaipur and Jaipur · Wed 16 – Mon 21 September 2026 · four travellers, three trains, three leave days.</p>
+    <p><b>Lake to Sandstone</b><br>Udaipur and Jaipur · Wed 16 – Mon 21 September 2026 · four travellers, three trains, two plans.</p>
     <p>Train timings checked against current published timetables; fares and entry fees are published bands, not live inventory. Reconfirm every PNR before you travel.</p>
   </div>
 </footer>
@@ -1550,6 +1909,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
   root.dataset.mode = 'balanced';
   root.dataset.weather = 'dry';
   root.dataset.alts = 'off';
+  root.dataset.plan = '1';
 
   /* ── LEDGER ────────────────────────────────────────────────
      One table of truth. Each row lists its cost per mode for each
@@ -1567,6 +1927,10 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
       del:{ shoestring:null, balanced:null, splurge:null },
       blr:{ shoestring:100, balanced:400, splurge:400 },
       note:{ shoestring:'airport bus to Chetak Circle' } },
+    { label:'Kumbhalgarh + Ranakpur day trip', only:2,
+      del:{ shoestring:700, balanced:1400, splurge:2000 },
+      blr:{ shoestring:700, balanced:1400, splurge:2000 },
+      note:{ shoestring:'RSRTC bus — Kumbhalgarh only', balanced:'shared cab, both sites, entries in', splurge:'private cab + guide' } },
     { label:'Rail across — 12982, Udaipur 00:25',
       del:{ shoestring:350, balanced:850, splurge:1250 },
       blr:{ shoestring:350, balanced:850, splurge:1250 },
@@ -1574,7 +1938,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
     { label:'Stay — 5 room-nights, twin sharing',
       del:{ shoestring:2900, balanced:4500, splurge:8000 },
       blr:{ shoestring:2900, balanced:4500, splurge:8000 },
-      note:{ shoestring:'4 nights — no Friday hold in Jaipur', balanced:'incl. Friday night held for the dawn arrival', splurge:'heritage havelis' } },
+      note:{ shoestring:'4 nights — no held room on arrival morning', balanced:'incl. the night held for the dawn arrival', splurge:'heritage havelis' } },
     { label:'Food — 5 days',
       del:{ shoestring:2800, balanced:4500, splurge:7200 },
       blr:{ shoestring:2800, balanced:4500, splurge:7200 } },
@@ -1592,10 +1956,10 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
     { label:'Shopping + buffer',
       del:{ shoestring:1200, balanced:2000, splurge:3000 },
       blr:{ shoestring:1200, balanced:2000, splurge:3000 } },
-    { label:'Rail out — Jaipur → Delhi, Mon evening',
+    { label:'Rail out — 12016 Ajmer Shatabdi, Mon ~17:35',
       del:{ shoestring:300, balanced:1100, splurge:1900 },
       blr:{ shoestring:null, balanced:null, splurge:null },
-      note:{ shoestring:'15716 Garib Nawaz, 14:00 — costs the afternoon', balanced:'12016 Ajmer Shatabdi, ~17:35', splurge:'12016 executive chair' } },
+      note:{ shoestring:'15716 Garib Nawaz, 14:00 — costs the afternoon', balanced:'chair car, catering in', splurge:'executive chair' } },
     { label:'Flight out — JAI → BLR, Mon 19:00',
       del:{ shoestring:null, balanced:null, splurge:null },
       blr:{ shoestring:4600, balanced:6200, splurge:6200 },
@@ -1604,8 +1968,13 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
 
   var NOTES = {
     shoestring:'Shoestring is sleeper class on all three trains, four nights instead of five, hostels and thalis, and the composite ticket without guides. It also means 15716 home at 14:00 on the Monday, which ends the trip at lunchtime — the one place this mode costs you something other than comfort.',
-    balanced:'Balanced is the plan as written: 3A on 20473 and 12982, the Friday-night Jaipur booking that gets you a room at dawn, guesthouses in both cities, one Ambrai dinner, a shared guide at Jantar Mantar, and the 12016 Shatabdi home at 17:35. Add-ons are costed separately at ₹2,200 zipline, ₹1,100 Chokhi Dhani, ₹1,600 cooking class.',
+    balanced:'Balanced is the plan as written: 3A on 20473 and 12982, the held room that gets you a bed at dawn, guesthouses in both cities, one Ambrai dinner, a shared guide at Jantar Mantar, and the 12016 Shatabdi home at 17:35. Add-ons are costed separately at ₹2,200 zipline, ₹1,100 Chokhi Dhani, ₹1,600 cooking class.',
     splurge:'Splurge is 2A berths on both night trains, heritage havelis, guides at every major monument, executive chair home, and all three add-ons. Well past the ₹30k band for the Bengaluru traveller — check it against hers before booking.'
+  };
+
+  var PLAN_NOTE = {
+    '1':' Plan 1 spends two days in Udaipur and three in Jaipur.',
+    '2':' Plan 2 adds the Kumbhalgarh and Ranakpur day trip and compresses Jaipur into two days — about ₹1,400 a head more.'
   };
 
   var tbody = document.getElementById('tbody');
@@ -1616,8 +1985,9 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
   function money(v){ return '₹' + v.toLocaleString('en-IN'); }
 
   function renderLedger(){
-    var mode = root.dataset.mode, sd = 0, sb = 0, html = '';
+    var mode = root.dataset.mode, plan = root.dataset.plan, sd = 0, sb = 0, html = '';
     ROWS.forEach(function (r) {
+      if (r.only && String(r.only) !== plan) return;
       var d = r.del[mode], b = r.blr[mode];
       if (d === null && b === null) return;
       if (d) sd += d;
@@ -1633,7 +2003,9 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
     countTo(totDel, sd); countTo(totBlr, sb);
     totDel.classList.toggle('over', sd > 30000);
     totBlr.classList.toggle('over', sb > 30000);
-    ledgerNote.textContent = NOTES[mode];
+    ledgerNote.textContent = NOTES[mode] + PLAN_NOTE[plan];
+    document.getElementById('shape1').dataset.active = plan === '1' ? 'yes' : 'no';
+    document.getElementById('shape2').dataset.active = plan === '2' ? 'yes' : 'no';
   }
 
   /* count-up so the deck total reads as a value changing, not a value swapping */
@@ -1657,7 +2029,7 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
       btn.parentElement.querySelectorAll('button').forEach(function (b) {
         b.setAttribute('aria-pressed', String(b === btn));
       });
-      if (key === 'mode') renderLedger();
+      if (key === 'mode' || key === 'plan') renderLedger();
     });
   });
   renderLedger();

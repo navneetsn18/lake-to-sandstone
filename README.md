@@ -1,19 +1,26 @@
 # Lake to Sandstone
 
-A five-day Udaipur and Jaipur itinerary for four travellers,
+Two five-day Udaipur and Jaipur itineraries for four travellers,
 Wed 16 - Mon 21 September 2026, moved entirely by rail.
 
-Three come out of Delhi on 20473 Chetak Express; one flies into Udaipur on the
-Thursday morning and back out of Jaipur at 19:00 on the Monday. The cities are
-joined by 12982 at 00:25, and the Delhi three go home on 12016 Ajmer Shatabdi.
-Two of the three trains run overnight, which is what makes five full daytimes
-fit inside three days of her leave.
+Both plans use the same bookings: 20473 Chetak Express out of Delhi Sarai
+Rohilla at 19:40 Wednesday, a Thursday-morning nonstop into Udaipur for the
+one coming from Bengaluru, 12982 out of Udaipur at 00:25, 12016 Ajmer
+Shatabdi home from Jaipur at ~17:35 Monday, and a 19:00 flight to Bengaluru.
+
+**Plan 1** takes the 00:25 on Friday night: two days in Udaipur, three in Jaipur.
+**Plan 2** takes it on Saturday night: three days in Udaipur including
+Kumbhalgarh and Ranakpur, two in Jaipur. About Rs 1,400 a head more.
+
+The only ticket that differs is the *date* on the 12982 booking - a 00:25
+departure belongs to the following calendar day.
 
 Single static page, no build step, no dependencies. `index.html` is the whole site.
 
 ## What it does
 
 - **Day-by-day itinerary** with timings, costs and a written alternate for every slot.
+- **Two plans**, toggled on the deck; the itinerary, checklist and budget all follow.
 - **Three budget modes** — shoestring, balanced, splurge. Switching one rewrites the
   itinerary and recosts the ledger live.
 - **A rain plan.** Every outdoor slot has an indoor twin; the weather toggle swaps them.
