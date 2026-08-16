@@ -1,0 +1,258 @@
+{
+ "hero": {
+  "key": "hero",
+  "title": "Pichola lake sunset.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Pichola_lake_sunset.JPG/1920px-Pichola_lake_sunset.JPG",
+  "artist": "Arjuncm3",
+  "lic": "CC BY-SA 3.0",
+  "idx": 1
+ },
+ "d-wed": {
+  "key": "d-wed",
+  "title": "Udaipur City railway station (5).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Udaipur_City_railway_station_%285%29.jpg/960px-Udaipur_City_railway_station_%285%29.jpg",
+  "artist": "Ji-Elle",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "d-thu": {
+  "key": "d-thu",
+  "title": "City Palace Udaipur Rajasthan India.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/City_Palace_Udaipur_Rajasthan_India.JPG/960px-City_Palace_Udaipur_Rajasthan_India.JPG",
+  "artist": "Hirumon",
+  "lic": "CC BY 3.0",
+  "idx": 1
+ },
+ "d-fri": {
+  "key": "d-fri",
+  "title": "Monsoon palace udaipur.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Monsoon_palace_udaipur.jpg/960px-Monsoon_palace_udaipur.jpg",
+  "artist": "Imatoz",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "d-satb": {
+  "key": "d-satb",
+  "title": "2nd longest fort wall of Kumbhalgarh fort.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/2nd_longest_fort_wall_of_Kumbhalgarh_fort.jpg/960px-2nd_longest_fort_wall_of_Kumbhalgarh_fort.jpg",
+  "artist": "Skmining",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "d-sata": {
+  "key": "d-sata",
+  "title": "Jaipur 03-2016 02 Amber Fort.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Jaipur_03-2016_02_Amber_Fort.jpg/960px-Jaipur_03-2016_02_Amber_Fort.jpg",
+  "artist": "A.Savin",
+  "lic": "FAL",
+  "idx": 1
+ },
+ "d-sun": {
+  "key": "d-sun",
+  "title": "East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/960px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+  "artist": "Chainwit.",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "d-mon": {
+  "key": "d-mon",
+  "title": "Patrika Gate Jawahar Circle Jaipur 2022-07.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Patrika_Gate_Jawahar_Circle_Jaipur_2022-07.jpg/960px-Patrika_Gate_Jawahar_Circle_Jaipur_2022-07.jpg",
+  "artist": "Chainwit.",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "s-pichola": {
+  "key": "s-pichola",
+  "title": "20191207 Lake Pichola, Udaipur, 1652 7315.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/20191207_Lake_Pichola%2C_Udaipur%2C_1652_7315.jpg/960px-20191207_Lake_Pichola%2C_Udaipur%2C_1652_7315.jpg",
+  "artist": "Jakub Ha\u0142un",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "s-jagmandir": {
+  "key": "s-jagmandir",
+  "title": "Jag Mandir Palace.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Jag_Mandir_Palace.jpg/960px-Jag_Mandir_Palace.jpg",
+  "artist": "Unknown",
+  "lic": "Public domain",
+  "idx": 1
+ },
+ "s-saheliyon": {
+  "key": "s-saheliyon",
+  "title": "Saheliyon-ki-Bari (Udaipur).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Saheliyon-ki-Bari_%28Udaipur%29.jpg/960px-Saheliyon-ki-Bari_%28Udaipur%29.jpg",
+  "artist": "Kshitiz Sikka",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "s-panna": {
+  "key": "s-panna",
+  "title": "20191219 Panna Meena ka Kund step well, Amber, Jaipur, 1130 9630.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/20191219_Panna_Meena_ka_Kund_step_well%2C_Amber%2C_Jaipur%2C_1130_9630.jpg/960px-20191219_Panna_Meena_ka_Kund_step_well%2C_Amber%2C_Jaipur%2C_1130_9630.jpg",
+  "artist": "Jakub Ha\u0142un",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "s-jaigarh": {
+  "key": "s-jaigarh",
+  "title": "Jaigarh Fort, Jaipur, 20191218 1554 9349.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Jaigarh_Fort%2C_Jaipur%2C_20191218_1554_9349.jpg/960px-Jaigarh_Fort%2C_Jaipur%2C_20191218_1554_9349.jpg",
+  "artist": "Jakub Ha\u0142un",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "s-jantar": {
+  "key": "s-jantar",
+  "title": "Doors of Jantar Mantar.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Doors_of_Jantar_Mantar.jpg/960px-Doors_of_Jantar_Mantar.jpg",
+  "artist": "Sudipta Maulik",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "s-nahargarh": {
+  "key": "s-nahargarh",
+  "title": "Nahargarh Fort, Jaipur, 20191218 1529 9314.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Nahargarh_Fort%2C_Jaipur%2C_20191218_1529_9314.jpg/960px-Nahargarh_Fort%2C_Jaipur%2C_20191218_1529_9314.jpg",
+  "artist": "Jakub Ha\u0142un",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "s-jalmahal": {
+  "key": "s-jalmahal",
+  "title": "Jaipur 03-2016 39 Jal Mahal - Water Palace.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg/960px-Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg",
+  "artist": "A.Savin",
+  "lic": "FAL",
+  "idx": 1
+ },
+ "s-citypal": {
+  "key": "s-citypal",
+  "title": "Pitam Niwas Chowk, City Palace, Jaipur, 20191218 0959 9057.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Pitam_Niwas_Chowk%2C_City_Palace%2C_Jaipur%2C_20191218_0959_9057.jpg/960px-Pitam_Niwas_Chowk%2C_City_Palace%2C_Jaipur%2C_20191218_0959_9057.jpg",
+  "artist": "Jakub Ha\u0142un",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "f-dalbaati": {
+  "key": "f-dalbaati",
+  "title": "\"Delectable Dal Baati Churma\".jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/%22Delectable_Dal_Baati_Churma%22.jpg/960px-%22Delectable_Dal_Baati_Churma%22.jpg",
+  "artist": "Mahi Tatavarty",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "f-kachori": {
+  "key": "f-kachori",
+  "title": "Kachori MA23.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Kachori_MA23.jpg/960px-Kachori_MA23.jpg",
+  "artist": "Rajeeb Dutta",
+  "lic": "CC BY-SA 3.0",
+  "idx": 1
+ },
+ "f-ghewar": {
+  "key": "f-ghewar",
+  "title": "Home Ghewar sweet.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Home_Ghewar_sweet.jpg/960px-Home_Ghewar_sweet.jpg",
+  "artist": "Patelaahil",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "f-gatte": {
+  "key": "f-gatte",
+  "title": "Gatte ki sabzi served with aamras and garlic chutney.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Gatte_ki_sabzi_served_with_aamras_and_garlic_chutney.jpg/960px-Gatte_ki_sabzi_served_with_aamras_and_garlic_chutney.jpg",
+  "artist": "Kanikatwl",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "f-thali": {
+  "key": "f-thali",
+  "title": "Rajasthani Thali at Rajdhani.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Rajasthani_Thali_at_Rajdhani.jpg/960px-Rajasthani_Thali_at_Rajdhani.jpg",
+  "artist": "Manasi nafde",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "f-lassi": {
+  "key": "f-lassi",
+  "title": "Real fruit lassi - Planet India.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Real_fruit_lassi_-_Planet_India.jpg/960px-Real_fruit_lassi_-_Planet_India.jpg",
+  "artist": "Andy Li",
+  "lic": "CC0",
+  "idx": 1
+ },
+ "f-chaat": {
+  "key": "f-chaat",
+  "title": "Golgappa Pani Puri India.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Golgappa_Pani_Puri_India.jpg/960px-Golgappa_Pani_Puri_India.jpg",
+  "artist": "Yusuke Kawasaki",
+  "lic": "CC BY 2.0",
+  "idx": 1
+ },
+ "f-laalmaas": {
+  "key": "f-laalmaas",
+  "title": "Odia Mutton Curry (Mansha Tarkari).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Odia_Mutton_Curry_%28Mansha_Tarkari%29.jpg/960px-Odia_Mutton_Curry_%28Mansha_Tarkari%29.jpg",
+  "artist": "Satwik Cuttack",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "k-chittor": {
+  "key": "k-chittor",
+  "title": "Vijaya Stambha, Chittorgarh 2011-12-14 9.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Vijaya_Stambha%2C_Chittorgarh_2011-12-14_9.jpg/960px-Vijaya_Stambha%2C_Chittorgarh_2011-12-14_9.jpg",
+  "artist": "Ratnesh1948",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "k-chandbaori": {
+  "key": "k-chandbaori",
+  "title": "Abhaneri-Chand Baori-13-Stufenbrunnen-2018-gje.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Abhaneri-Chand_Baori-13-Stufenbrunnen-2018-gje.jpg/960px-Abhaneri-Chand_Baori-13-Stufenbrunnen-2018-gje.jpg",
+  "artist": "Gerd Eichmann",
+  "lic": "CC BY 4.0",
+  "idx": 1
+ },
+ "k-pushkar": {
+  "key": "k-pushkar",
+  "title": "Ghats oni Pushkar's lake being dredged Rajasthan.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Ghats_oni_Pushkar%27s_lake_being_dredged_Rajasthan.jpg/960px-Ghats_oni_Pushkar%27s_lake_being_dredged_Rajasthan.jpg",
+  "artist": "Pierre Andr\u00e9 Leclercq",
+  "lic": "CC0",
+  "idx": 1
+ },
+ "k-jodhpur": {
+  "key": "k-jodhpur",
+  "title": "20191210 Mehrangarh Fort, Jodhpur 1016 7834.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/20191210_Mehrangarh_Fort%2C_Jodhpur_1016_7834.jpg/960px-20191210_Mehrangarh_Fort%2C_Jodhpur_1016_7834.jpg",
+  "artist": "Jakub Ha\u0142un",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "plate": {
+  "key": "plate",
+  "title": "Jaipur City and Nahargarh fort.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Jaipur_City_and_Nahargarh_fort.jpg/1920px-Jaipur_City_and_Nahargarh_fort.jpg",
+  "artist": "Harshil s mehta",
+  "lic": "CC BY 4.0",
+  "idx": 1
+ },
+ "k-ranakpur": {
+  "key": "k-ranakpur",
+  "title": "Pillars of Ranakpur Jain Temple 02.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Pillars_of_Ranakpur_Jain_Temple_02.jpg/960px-Pillars_of_Ranakpur_Jain_Temple_02.jpg",
+  "artist": "Banerjeedebasis",
+  "lic": "CC BY-SA 4.0",
+  "idx": 1
+ },
+ "k-balloon": {
+  "key": "k-balloon",
+  "title": "Hot Air Balloon Ride by Sky Waltz.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Hot_Air_Balloon_Ride_by_Sky_Waltz.jpg/960px-Hot_Air_Balloon_Ride_by_Sky_Waltz.jpg",
+  "artist": "Meeta",
+  "lic": "Public domain",
+  "idx": 1
+ }
+}

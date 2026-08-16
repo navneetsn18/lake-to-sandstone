@@ -3,83 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0C0D0F" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#EFEEEA" media="(prefers-color-scheme: light)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%86%3C/text%3E%3C/svg%3E">
-<link rel="preload" as="image" href="https://picsum.photos/seed/udaipur-pichola-first-light/1800/1000">
+<meta name="theme-color" content="#FFFCFD">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%B0%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+<link rel="preload" as="image" href="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Pichola_lake_sunset.JPG/1920px-Pichola_lake_sunset.JPG">
 <title>Udaipur &amp; Jaipur, 16-21 Sep 2026</title>
-<meta name="description" content="A five-day Udaipur and Jaipur trip for four people, moved by three trains. Full timetable, the five tickets to book, what it costs, and the one booking that catches everybody.">
+<meta name="description" content="A five-day Udaipur and Jaipur trip for four people, moved by three trains. Full timetable, the sights, the food, the five tickets to book, and what it costs.">
 <meta property="og:title" content="Udaipur &amp; Jaipur, 16-21 Sep 2026">
 <meta property="og:description" content="Three trains, five days, four people. The whole trip on one page.">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Pichola_lake_sunset.JPG/1920px-Pichola_lake_sunset.JPG">
 
 <style>
 /* ══════════════════════════════════════════════════════════════════
    UDAIPUR / JAIPUR - trip sheet
-   Thesis: this is a timetable, not an essay. The subject's own artifact
-   is the departure board, so the page borrows that vernacular: mono for
-   everything countable, one signal-amber accent, and a strict time-left
-   event-right grid that holds from the hero to the last row.
-   Dials: VARIANCE 4 / MOTION 3 / DENSITY 6.
+   Light-committed by request: white ground, one pink accent. The pink is
+   not arbitrary - Jaipur was painted this colour in 1876 and never
+   repainted - so the page takes its palette from its own subject.
+   Structure stays a timetable rather than an essay: mono for everything
+   countable, a strict time-left event-right grid, and photographs of the
+   actual places so the plan is legible before you read a word of it.
    ══════════════════════════════════════════════════════════════════ */
 
 :root{
-  --bg:      #0C0D0F;
-  --panel:   #141619;
-  --panel-2: #1B1E22;
-  --line:    rgba(238,235,228,.10);
-  --line-2:  rgba(238,235,228,.055);
+  --bg:      #FFFCFD;
+  --panel:   #FCF4F7;
+  --panel-2: #F7E9EF;
+  --line:    rgba(138,26,71,.15);
+  --line-2:  rgba(138,26,71,.08);
 
-  --ink:     #F2F0EC;
-  --ink-2:   #A9A69F;
-  --ink-3:   #6E6C67;
+  --ink:     #24131B;
+  --ink-2:   #6A5460;
+  --ink-3:   #7E6B74;
 
-  --accent:     #F0A93B;
-  --accent-ink: #17130A;
-  --accent-dim: rgba(240,169,59,.16);
-  --accent-line:rgba(240,169,59,.34);
+  --accent:      #C0285C;
+  --accent-ink:  #FFF7FA;
+  --accent-dim:  rgba(192,40,92,.09);
+  --accent-line: rgba(192,40,92,.26);
 
-  --a: #F0A93B;   /* plan A */
-  --b: #6FBF9B;   /* plan B: the only second hue on the page, and it is semantic */
-  --a-dim: rgba(240,169,59,.14);
-  --b-dim: rgba(111,191,155,.14);
+  --a: #C0285C;   /* plan A, the page accent */
+  --b: #1F6B4F;   /* plan B, the only second hue and it is purely semantic */
+  --a-dim: rgba(192,40,92,.10);
+  --b-dim: rgba(31,107,79,.10);
 
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
   --sans: "Avenir Next", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
 
   --ease: cubic-bezier(.2,.7,.2,1);
   --pad: clamp(18px, 4vw, 40px);
-  --frame: 1120px;
-  color-scheme: dark;
-}
-@media (prefers-color-scheme: light){
-  :root:not([data-theme="dark"]){
-    --bg:      #EFEEEA;
-    --panel:   #FAFAF8;
-    --panel-2: #F3F2EE;
-    --line:    rgba(22,23,26,.14);
-    --line-2:  rgba(22,23,26,.07);
-    --ink:     #16171A;
-    --ink-2:   #52555C;
-    --ink-3:   #86898F;
-    --accent:     #8A5300;
-    --accent-ink: #FFFDF8;
-    --accent-dim: rgba(138,83,0,.10);
-    --accent-line:rgba(138,83,0,.30);
-    --a: #8A5300;
-    --b: #1F6B4F;
-    --a-dim: rgba(138,83,0,.10);
-    --b-dim: rgba(31,107,79,.10);
-    color-scheme: light;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0C0D0F; --panel:#141619; --panel-2:#1B1E22;
-  --line:rgba(238,235,228,.10); --line-2:rgba(238,235,228,.055);
-  --ink:#F2F0EC; --ink-2:#A9A69F; --ink-3:#6E6C67;
-  --accent:#F0A93B; --accent-ink:#17130A;
-  --accent-dim:rgba(240,169,59,.16); --accent-line:rgba(240,169,59,.34);
-  --a:#F0A93B; --b:#6FBF9B; --a-dim:rgba(240,169,59,.14); --b-dim:rgba(111,191,155,.14);
-  color-scheme: dark;
+  --frame: 1180px;
+  --r: 12px;
+  color-scheme: light;
 }
 
 *,*::before,*::after{ box-sizing:border-box }
@@ -91,16 +64,14 @@ body{
 }
 :focus-visible{ outline:2px solid var(--accent); outline-offset:3px; border-radius:4px }
 ::selection{ background:var(--accent); color:var(--accent-ink) }
+img{ display:block; max-width:100%; height:auto }
 
 .skip{ position:absolute; left:-9999px; background:var(--accent); color:var(--accent-ink); padding:12px 18px; z-index:99 }
 .skip:focus{ left:0; top:0 }
 
 /* ── type ─────────────────────────────────────────────────────── */
-h1,h2,h3{
-  font-family:var(--mono); font-weight:600; margin:0;
-  letter-spacing:-.03em; text-wrap:balance;
-}
-h1{ font-size:clamp(38px,8vw,86px); line-height:.94 }
+h1,h2,h3{ font-family:var(--mono); font-weight:600; margin:0; letter-spacing:-.03em; text-wrap:balance }
+h1{ font-size:clamp(38px,8vw,84px); line-height:.94 }
 h2{ font-size:clamp(23px,3.4vw,34px); line-height:1.06 }
 h3{ font-size:17px; letter-spacing:-.015em }
 p{ margin:0 0 .85em } p:last-child{ margin-bottom:0 }
@@ -109,94 +80,61 @@ strong{ font-weight:600; color:var(--ink) }
 em{ font-style:italic }
 .mono{ font-family:var(--mono); font-variant-numeric:tabular-nums; letter-spacing:-.02em }
 .dim{ color:var(--ink-2) }
-.tiny{
-  font-family:var(--mono); font-size:10.5px; letter-spacing:.14em;
-  text-transform:uppercase; color:var(--ink-3);
-}
+.tiny{ font-family:var(--mono); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-3) }
 
 /* ── frame ────────────────────────────────────────────────────── */
 .wrap{ max-width:var(--frame); margin-inline:auto; padding-inline:var(--pad) }
-section{ padding-block:clamp(48px,7vw,84px); scroll-margin-top:64px }
+section{ padding-block:clamp(46px,6.5vw,80px); scroll-margin-top:64px }
 .head{ display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; margin-bottom:8px }
-.head .num{
-  font-family:var(--mono); font-size:12px; color:var(--accent);
-  border:1px solid var(--accent-line); border-radius:4px; padding:2px 7px;
-}
-.sub{ color:var(--ink-2); max-width:64ch; margin-bottom:28px; font-size:15.5px }
+.head .num{ font-family:var(--mono); font-size:12px; color:var(--accent); border:1px solid var(--accent-line); border-radius:4px; padding:2px 7px }
+.sub{ color:var(--ink-2); max-width:64ch; margin-bottom:26px; font-size:15.5px }
+.tint{ background:var(--panel) }
 
 /* ── nav ──────────────────────────────────────────────────────── */
-.bar{
-  position:sticky; top:0; z-index:20;
-  background:color-mix(in oklab, var(--bg) 88%, transparent);
-  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line);
-}
-.bar-in{
-  max-width:var(--frame); margin-inline:auto; padding:0 var(--pad);
-  display:flex; align-items:center; gap:4px; height:52px; overflow-x:auto;
-  scrollbar-width:none;
-}
+.bar{ position:sticky; top:0; z-index:20; background:color-mix(in oklab, var(--bg) 90%, transparent);
+      backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid var(--line) }
+.bar-in{ max-width:var(--frame); margin-inline:auto; padding:0 var(--pad); display:flex; align-items:center;
+         gap:4px; height:52px; overflow-x:auto; scrollbar-width:none }
 .bar-in::-webkit-scrollbar{ display:none }
-.bar a{
-  font-family:var(--mono); font-size:12px; letter-spacing:-.01em;
-  color:var(--ink-2); text-decoration:none; padding:6px 11px; border-radius:5px;
-  white-space:nowrap; transition:color .2s var(--ease), background .2s var(--ease);
-}
+.bar a{ font-family:var(--mono); font-size:12px; color:var(--ink-2); text-decoration:none; padding:6px 11px;
+        border-radius:5px; white-space:nowrap; transition:color .2s var(--ease), background .2s var(--ease) }
 .bar a:hover{ color:var(--ink); background:var(--line-2) }
 .bar a.on{ color:var(--accent-ink); background:var(--accent) }
-.bar .mark{
-  font-family:var(--mono); font-size:12px; color:var(--ink-3);
-  padding-right:12px; margin-right:6px; border-right:1px solid var(--line); white-space:nowrap;
-}
+.bar .mark{ font-family:var(--mono); font-size:12px; color:var(--ink-3); padding-right:12px; margin-right:6px;
+            border-right:1px solid var(--line); white-space:nowrap }
 
 /* ── hero ─────────────────────────────────────────────────────── */
-.hero{
-  position:relative; padding-block:clamp(56px,9vw,104px) clamp(40px,6vw,64px);
-  background-image:
-    linear-gradient(172deg,
-      color-mix(in oklab, var(--bg) 58%, transparent) 0%,
-      color-mix(in oklab, var(--bg) 86%, transparent) 55%,
-      var(--bg) 97%),
-    var(--shot,none);
-  background-size:auto, cover; background-position:center, center 30%;
-  border-bottom:1px solid var(--line);
+.hero{ position:relative; overflow:hidden; border-bottom:1px solid var(--line) }
+.hero-img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 42% }
+.hero::after{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(96deg, var(--bg) 26%, color-mix(in oklab, var(--bg) 72%, transparent) 58%,
+             color-mix(in oklab, var(--bg) 22%, transparent) 100%);
 }
+.hero .wrap{ position:relative; z-index:1; padding-block:clamp(52px,8vw,96px) clamp(38px,5vw,60px) }
 .hero h1{ margin:14px 0 18px }
-.hero h1 .to{ color:var(--ink-3) }
-.hero-line{ max-width:52ch; color:var(--ink-2); font-size:17px; margin-bottom:30px }
-.facts{
-  display:grid; grid-template-columns:repeat(auto-fit,minmax(122px,1fr));
-  border:1px solid var(--line); border-radius:10px; overflow:hidden;
-  background:color-mix(in oklab, var(--panel) 78%, transparent);
-}
-.facts div{ padding:14px 16px; border-right:1px solid var(--line) }
+.hero h1 .to{ color:var(--accent) }
+.hero-line{ max-width:50ch; color:var(--ink-2); font-size:17px; margin-bottom:28px }
+.facts{ display:grid; grid-template-columns:repeat(auto-fit,minmax(118px,1fr)); border:1px solid var(--line);
+        border-radius:10px; overflow:hidden; background:color-mix(in oklab, var(--bg) 88%, transparent) }
+.facts div{ padding:13px 15px; border-right:1px solid var(--line) }
 .facts div:last-child{ border-right:0 }
-.facts dt{
-  font-family:var(--mono); font-size:10px; letter-spacing:.14em;
-  text-transform:uppercase; color:var(--ink-3); margin-bottom:5px;
+.facts dt{ font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-3); margin-bottom:5px }
+.facts dd{ margin:0; font-family:var(--mono); font-size:17px; font-variant-numeric:tabular-nums; letter-spacing:-.03em }
+@media (max-width:900px){
+  .hero::after{ background:linear-gradient(178deg, color-mix(in oklab, var(--bg) 62%, transparent) 0%,
+                color-mix(in oklab, var(--bg) 90%, transparent) 46%, var(--bg) 88%) }
 }
-.facts dd{
-  margin:0; font-family:var(--mono); font-size:17px;
-  font-variant-numeric:tabular-nums; letter-spacing:-.03em;
-}
-@media (max-width:560px){
-  .facts div{ border-right:0; border-bottom:1px solid var(--line) }
-  .facts div:last-child{ border-bottom:0 }
-}
+@media (max-width:560px){ .facts div{ border-right:0; border-bottom:1px solid var(--line) } .facts div:last-child{ border-bottom:0 } }
 
 /* ── plan chooser ─────────────────────────────────────────────── */
-.plans{ display:grid; grid-template-columns:repeat(auto-fit,minmax(292px,1fr)); gap:14px }
-.plan{
-  border:1px solid var(--line); border-radius:12px; background:var(--panel);
-  padding:22px; display:flex; flex-direction:column; gap:12px;
-  transition:border-color .25s var(--ease), background .25s var(--ease);
-}
-.plan[data-on="yes"]{ border-color:var(--key); background:color-mix(in oklab, var(--keydim) 55%, var(--panel)) }
+.plans{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px }
+.plan{ border:1px solid var(--line); border-radius:var(--r); background:var(--bg); padding:22px;
+       display:flex; flex-direction:column; gap:12px; transition:border-color .25s var(--ease), background .25s var(--ease) }
+.plan[data-on="yes"]{ border-color:var(--key); background:color-mix(in oklab, var(--keydim) 50%, var(--bg)) }
 .plan-top{ display:flex; align-items:center; gap:10px }
-.plan-tag{
-  font-family:var(--mono); font-size:11px; font-weight:600; letter-spacing:.08em;
-  color:var(--key); border:1px solid var(--key); border-radius:4px; padding:2px 8px;
-}
+.plan-tag{ font-family:var(--mono); font-size:11px; font-weight:600; letter-spacing:.08em; color:var(--key);
+           border:1px solid var(--key); border-radius:4px; padding:2px 8px }
 .plan h3{ flex:1 }
 .plan .split{ font-family:var(--mono); font-size:12.5px; color:var(--ink-2); font-variant-numeric:tabular-nums }
 .plan > p{ font-size:14.5px; color:var(--ink-2); margin:0 }
@@ -204,79 +142,81 @@ section{ padding-block:clamp(48px,7vw,84px); scroll-margin-top:64px }
 .plan li{ display:grid; grid-template-columns:14px 1fr; gap:9px; font-size:14px; color:var(--ink-2); line-height:1.42 }
 .plan li::before{ content:"+"; font-family:var(--mono); color:var(--key); font-size:13px }
 .plan li.no::before{ content:"\2013"; color:var(--ink-3) }
-.plan-cost{
-  margin-top:auto; padding-top:13px; border-top:1px solid var(--line);
-  font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums;
-  display:flex; justify-content:space-between; gap:10px; color:var(--ink-2);
-}
-.plan-pick{
-  appearance:none; border:1px solid var(--key); background:transparent; color:var(--key);
-  font:inherit; font-family:var(--mono); font-size:12.5px; cursor:pointer;
-  padding:9px 14px; border-radius:7px;
-  transition:background .2s var(--ease), color .2s var(--ease), transform .12s var(--ease);
-}
+.plan-cost{ margin-top:auto; padding-top:13px; border-top:1px solid var(--line); font-family:var(--mono);
+            font-size:13px; font-variant-numeric:tabular-nums; display:flex; justify-content:space-between; gap:10px; color:var(--ink-2) }
+.plan-pick{ appearance:none; border:1px solid var(--key); background:transparent; color:var(--key); font:inherit;
+            font-family:var(--mono); font-size:12.5px; cursor:pointer; padding:9px 14px; border-radius:7px;
+            transition:background .2s var(--ease), color .2s var(--ease), transform .12s var(--ease) }
 .plan-pick:hover{ background:var(--keydim) }
 .plan-pick:active{ transform:translateY(1px) }
-.plan[data-on="yes"] .plan-pick{ background:var(--key); color:var(--bg) }
+.plan[data-on="yes"] .plan-pick{ background:var(--key); color:var(--accent-ink) }
 .pa{ --key:var(--a); --keydim:var(--a-dim) }
 .pb{ --key:var(--b); --keydim:var(--b-dim) }
 
 /* ── timetable ────────────────────────────────────────────────── */
-.day{ border:1px solid var(--line); border-radius:12px; background:var(--panel); margin-bottom:10px; overflow:hidden }
-.day > summary{
-  display:grid; grid-template-columns:88px 1fr auto; gap:16px; align-items:center;
-  padding:15px 18px; cursor:pointer; list-style:none;
-  transition:background .2s var(--ease);
-}
+.day{ border:1px solid var(--line); border-radius:var(--r); background:var(--bg); margin-bottom:10px; overflow:hidden }
+.day > summary{ display:grid; grid-template-columns:56px 84px 1fr auto; gap:14px; align-items:center;
+                padding:12px 16px; cursor:pointer; list-style:none; transition:background .2s var(--ease) }
 .day > summary::-webkit-details-marker{ display:none }
-.day > summary:hover{ background:var(--panel-2) }
+.day > summary:hover{ background:var(--panel) }
+.thumb{ width:56px; height:56px; border-radius:8px; object-fit:cover; border:1px solid var(--line) }
 .day-date{ font-family:var(--mono); font-size:13px; font-variant-numeric:tabular-nums; color:var(--accent) }
 .day-what{ font-size:15.5px; font-weight:600 }
 .day-what span.s{ display:block; font-weight:400; font-size:13.5px; color:var(--ink-2); margin-top:2px }
 .day-more{ font-family:var(--mono); font-size:11px; color:var(--ink-3); white-space:nowrap }
 .day[open] .day-more::after{ content:" \2212" }
 .day:not([open]) .day-more::after{ content:" +" }
-.day-body{ padding:2px 18px 16px; border-top:1px solid var(--line-2) }
+.day-body{ padding:2px 16px 14px; border-top:1px solid var(--line-2) }
 
 .row{ display:grid; grid-template-columns:64px 1fr auto; gap:8px 16px; padding:11px 0; border-bottom:1px solid var(--line-2) }
 .row:last-child{ border-bottom:0 }
 .row > time{ font-family:var(--mono); font-size:12.5px; font-variant-numeric:tabular-nums; color:var(--ink-3); padding-top:2px }
 .row b{ font-weight:600; font-size:14.5px; display:block }
 .row p{ font-size:13.6px; color:var(--ink-2); margin:3px 0 0; line-height:1.45 }
-.row .rs{
-  font-family:var(--mono); font-size:12px; color:var(--ink-3);
-  font-variant-numeric:tabular-nums; white-space:nowrap; padding-top:3px;
+.row .rs{ font-family:var(--mono); font-size:12px; color:var(--ink-3); font-variant-numeric:tabular-nums; white-space:nowrap; padding-top:3px }
+@media (max-width:720px){
+  .day > summary{ grid-template-columns:48px 1fr auto; gap:11px }
+  .day-date{ grid-column:2; font-size:12px }
+  .day-what{ grid-column:2 }
+  .day-more{ grid-column:3 }
+  .thumb{ width:48px; height:48px; grid-row:span 2 }
 }
 @media (max-width:620px){
   .row{ grid-template-columns:54px 1fr; gap:5px 12px }
   .row .rs{ grid-column:2 }
-  .day > summary{ grid-template-columns:74px 1fr; gap:10px }
-  .day-more{ grid-column:2; text-align:left }
 }
 
-/* rows and whole days that belong to one plan only */
+/* rows and whole days belonging to one plan only */
 .only{ --key:var(--a); border-left:3px solid var(--key); padding-left:13px }
 .only[data-only="B"]{ --key:var(--b) }
-details.only{ padding-left:0; border-left-width:3px }
-.flag{
-  font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--key);
-  border:1px solid var(--key); border-radius:3px; padding:1px 5px; margin-left:8px; vertical-align:1px;
-}
+details.only{ padding-left:0 }
+.flag{ font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--key); border:1px solid var(--key);
+       border-radius:3px; padding:1px 5px; margin-left:8px; vertical-align:1px }
 .flag.fa{ --key:var(--a) } .flag.fb{ --key:var(--b) }
-body[data-plan="A"] .only[data-only="B"],
-body[data-plan="B"] .only[data-only="A"]{ opacity:.4 }
-body[data-plan="A"] .only[data-only="B"] p,
-body[data-plan="B"] .only[data-only="A"] p{ display:none }
+body[data-plan="A"] .only[data-only="B"], body[data-plan="B"] .only[data-only="A"]{ opacity:.42 }
+body[data-plan="A"] .only[data-only="B"] p, body[data-plan="B"] .only[data-only="A"] p{ display:none }
+
+/* ── galleries ────────────────────────────────────────────────── */
+.gal{ display:grid; grid-template-columns:repeat(auto-fill,minmax(228px,1fr)); gap:12px }
+.shot,.dish,.miss{ margin:0; border:1px solid var(--line); border-radius:var(--r); overflow:hidden;
+                   background:var(--bg); display:flex; flex-direction:column }
+.shot-img{ width:100%; aspect-ratio:4/3; object-fit:cover }
+.dish-img{ width:100%; aspect-ratio:4/3; object-fit:cover }
+.miss-img{ width:100%; aspect-ratio:16/10; object-fit:cover }
+.shot figcaption,.dish figcaption,.miss figcaption{ padding:12px 14px 14px; display:flex; flex-direction:column; gap:3px; flex:1 }
+.shot b,.dish b,.miss b{ font-size:14.5px; font-weight:600 }
+.shot span,.dish span:not(.meta){ font-size:12.8px; color:var(--ink-2); line-height:1.42 }
+.dish em{ font-family:var(--mono); font-style:normal; font-size:11px; color:var(--accent); margin-top:5px }
+.miss p{ font-size:13.4px; color:var(--ink-2); margin:2px 0 0; line-height:1.44 }
+.miss .meta{ font-family:var(--mono); font-size:11px; color:var(--ink-3); margin-top:auto; padding-top:9px }
 
 /* ── tables ───────────────────────────────────────────────────── */
-.tbl{ border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel) }
+.tbl{ border:1px solid var(--line); border-radius:var(--r); overflow:hidden; background:var(--bg) }
 .tbl-scroll{ overflow-x:auto }
 table{ width:100%; border-collapse:collapse; font-size:14.5px; min-width:520px }
 th,td{ padding:11px 16px; text-align:left }
-thead th{
-  font-family:var(--mono); font-size:10.5px; letter-spacing:.12em; text-transform:uppercase;
-  color:var(--ink-3); font-weight:400; background:var(--panel-2); border-bottom:1px solid var(--line);
-}
+thead th{ font-family:var(--mono); font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-3);
+          font-weight:400; background:var(--panel); border-bottom:1px solid var(--line) }
 tbody tr td{ border-top:1px solid var(--line-2) }
 tbody tr:first-child td{ border-top:0 }
 tbody tr.group td{ border-top:1px solid var(--line) }
@@ -285,70 +225,54 @@ tfoot td{ background:var(--accent-dim); border-top:1px solid var(--accent-line);
 tfoot td.r{ font-size:15.5px }
 
 /* ── booking list ─────────────────────────────────────────────── */
-.book{
-  list-style:none; margin:0; padding:0; border:1px solid var(--line);
-  border-radius:12px; background:var(--panel); overflow:hidden;
-}
-.book li{
-  display:grid; grid-template-columns:auto 1fr auto; gap:14px; align-items:baseline;
-  padding:14px 18px; border-top:1px solid var(--line-2); font-size:14.8px;
-}
+.book{ list-style:none; margin:0; padding:0; border:1px solid var(--line); border-radius:var(--r); background:var(--bg); overflow:hidden }
+.book li{ display:grid; grid-template-columns:auto 1fr auto; gap:14px; align-items:baseline; padding:14px 18px;
+          border-top:1px solid var(--line-2); font-size:14.8px }
 .book li:first-child{ border-top:0 }
-.book li::before{
-  content:""; width:13px; height:13px; border:1.5px solid var(--accent-line);
-  border-radius:3px; align-self:center;
-}
+.book li::before{ content:""; width:13px; height:13px; border:1.5px solid var(--accent-line); border-radius:3px; align-self:center }
 .book .when{ font-family:var(--mono); font-size:11.5px; color:var(--accent); white-space:nowrap }
 .book .when.soon{ color:var(--accent-ink); background:var(--accent); padding:2px 7px; border-radius:4px }
 
-/* ── notes ────────────────────────────────────────────────────── */
-.note{
-  border:1px solid var(--accent-line); background:var(--accent-dim);
-  border-radius:10px; padding:16px 18px; font-size:14.8px; line-height:1.5;
-}
+/* ── notes / cards ────────────────────────────────────────────── */
+.note{ border:1px solid var(--accent-line); background:var(--accent-dim); border-radius:10px; padding:16px 18px; font-size:14.8px; line-height:1.5 }
 .note h3{ color:var(--accent); margin-bottom:5px; font-size:13px; letter-spacing:.06em; text-transform:uppercase }
-
-/* ── cards ────────────────────────────────────────────────────── */
 .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(238px,1fr)); gap:12px }
-.card{ border:1px solid var(--line); border-radius:11px; background:var(--panel); padding:18px }
+.card{ border:1px solid var(--line); border-radius:11px; background:var(--bg); padding:18px }
 .card h3{ margin-bottom:7px }
 .card p{ font-size:13.8px; color:var(--ink-2); margin:0 }
-.card .meta{ font-family:var(--mono); font-size:11.5px; color:var(--ink-3); display:block; margin-top:9px }
 .card ul{ margin:0; padding-left:1.05em; font-size:14px; color:var(--ink-2) }
 .card li{ margin-bottom:6px } .card li:last-child{ margin-bottom:0 }
 .card li::marker{ color:var(--accent) }
 
-/* ── city plate ───────────────────────────────────────────────── */
-.plate{
-  position:relative; border-radius:12px; overflow:hidden; border:1px solid var(--line);
-  padding:clamp(26px,5vw,44px); margin-bottom:20px;
-  background-image:
-    linear-gradient(100deg, var(--panel) 12%, color-mix(in oklab, var(--panel) 42%, transparent) 78%),
-    var(--shot,none);
-  background-size:auto, cover; background-position:center, center 40%;
-}
-.plate h2{ margin-bottom:6px }
-.plate p{ color:var(--ink-2); max-width:46ch; font-size:14.8px; margin:0 }
-.plate .tiny{ margin-bottom:10px; display:block }
+/* ── weather plate ────────────────────────────────────────────── */
+.plate{ position:relative; border-radius:var(--r); overflow:hidden; border:1px solid var(--line); margin-bottom:18px }
+.plate img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
+.plate .inner{ position:relative; z-index:1; padding:clamp(24px,4.5vw,40px);
+  background:linear-gradient(96deg, var(--bg) 30%, color-mix(in oklab, var(--bg) 74%, transparent) 62%, color-mix(in oklab, var(--bg) 26%, transparent) 100%) }
+.plate h2{ margin-bottom:6px } .plate p{ color:var(--ink-2); max-width:46ch; font-size:14.8px; margin:0 }
+.plate .tiny{ margin-bottom:9px; display:block }
 @media (max-width:720px){
-  .plate{
-    background-image:
-      linear-gradient(180deg, color-mix(in oklab, var(--panel) 82%, transparent) 0%, var(--panel) 68%),
-      var(--shot,none);
-  }
+  .plate .inner{ background:linear-gradient(178deg, color-mix(in oklab, var(--bg) 66%, transparent) 0%, var(--bg) 62%) }
 }
 
-footer{ border-top:1px solid var(--line); padding-block:32px 56px; font-size:13.5px; color:var(--ink-3) }
+/* ── footer + credits ─────────────────────────────────────────── */
+footer{ border-top:1px solid var(--line); padding-block:30px 56px; font-size:13.5px; color:var(--ink-3); background:var(--panel) }
 footer p{ max-width:62ch }
+.credits{ margin-top:18px; font-size:12.5px }
+.credits summary{ cursor:pointer; font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-3) }
+.credits ul{ list-style:none; margin:12px 0 0; padding:0; columns:2; column-gap:26px }
+.credits li{ break-inside:avoid; margin-bottom:6px; line-height:1.4 }
+.credits a{ color:var(--ink-2); text-decoration:none } .credits a:hover{ color:var(--accent) }
+.credits span{ display:block; color:var(--ink-3); font-size:11.5px }
+@media (max-width:640px){ .credits ul{ columns:1 } }
 
 /* ── motion: calm, and only where it helps you read ───────────── */
-@keyframes up{ from{ opacity:0; transform:translateY(14px) } to{ opacity:1; transform:none } }
+@keyframes up{ from{ opacity:0; transform:translateY(12px) } to{ opacity:1; transform:none } }
 .rise{ opacity:0 }
 @supports (animation-timeline: view()){
-  .rise{ animation:up .01s linear both; animation-timeline:view(block); animation-range:entry 3% cover 20% }
+  .rise{ animation:up .01s linear both; animation-timeline:view(block); animation-range:entry 2% cover 18% }
 }
-.rise.seen{ animation:up .5s var(--ease) both }
-
+.rise.seen{ animation:up .45s var(--ease) both }
 @media (prefers-reduced-motion: reduce){
   html{ scroll-behavior:auto }
   *,*::before,*::after{ animation-duration:.001s !important; transition-duration:.001s !important }
@@ -365,6 +289,8 @@ footer p{ max-width:62ch }
     <span class="mark">UDZ &#8594; JP</span>
     <a href="#choose">Choose</a>
     <a href="#timetable">Timetable</a>
+    <a href="#sights">Sights</a>
+    <a href="#eat">Eat</a>
     <a href="#tickets">Tickets</a>
     <a href="#cost">Cost</a>
     <a href="#skipping">Skipping</a>
@@ -372,8 +298,8 @@ footer p{ max-width:62ch }
   </div>
 </nav>
 
-<!-- photo: Lake Pichola at first light. picsum seed is a stand-in for a real shot. -->
-<header class="hero" style="--shot:url('https://picsum.photos/seed/udaipur-pichola-first-light/1800/1000')">
+<header class="hero">
+  <img class="hero-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Pichola_lake_sunset.JPG/1920px-Pichola_lake_sunset.JPG" alt="Lake Pichola at sunset, Udaipur" fetchpriority="high">
   <div class="wrap">
     <span class="tiny">Wed 16 to Mon 21 September 2026</span>
     <h1>Udaipur <span class="to">to</span> Jaipur</h1>
@@ -396,10 +322,7 @@ footer p{ max-width:62ch }
 
     <div class="plans">
       <article class="plan pa" id="planA" data-on="yes">
-        <div class="plan-top">
-          <span class="plan-tag">PLAN A</span>
-          <h3>Jaipur gets the day</h3>
-        </div>
+        <div class="plan-top"><span class="plan-tag">PLAN A</span><h3>Jaipur gets the day</h3></div>
         <p class="split">Udaipur 2 nights &nbsp;/&nbsp; Jaipur 3 nights</p>
         <p>Leave Udaipur late on Friday. Three unhurried days in Jaipur.</p>
         <ul>
@@ -413,10 +336,7 @@ footer p{ max-width:62ch }
       </article>
 
       <article class="plan pb" id="planB" data-on="no">
-        <div class="plan-top">
-          <span class="plan-tag">PLAN B</span>
-          <h3>Mewar gets the day</h3>
-        </div>
+        <div class="plan-top"><span class="plan-tag">PLAN B</span><h3>Mewar gets the day</h3></div>
         <p class="split">Udaipur 3 nights &nbsp;/&nbsp; Jaipur 2 nights</p>
         <p>Leave Udaipur late on Saturday. The extra day buys two big sites.</p>
         <ul>
@@ -438,13 +358,14 @@ footer p{ max-width:62ch }
 </section>
 
 <!-- ═══ 02 TIMETABLE ═══ -->
-<section id="timetable">
+<section id="timetable" class="tint">
   <div class="wrap">
     <div class="head"><span class="num">02</span><h2>The whole trip</h2></div>
     <p class="sub">Six days, top to bottom. Open any day for the hour-by-hour. Anything marked <span class="flag fa">A</span> or <span class="flag fb">B</span> belongs to one plan only; the other dims but stays on the page, so you can always see what you traded away.</p>
 
     <details class="day rise">
       <summary>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Udaipur_City_railway_station_%285%29.jpg/960px-Udaipur_City_railway_station_%285%29.jpg" alt="Udaipur City railway station" title="Udaipur City railway station (5).jpg by Ji-Elle (CC BY-SA 4.0)" width="120" height="120" class="thumb" loading="lazy" decoding="async">
         <span class="day-date">Wed 16</span>
         <span class="day-what">Delhi to Udaipur, overnight<span class="s">20473 Chetak Express, Sarai Rohilla 19:40</span></span>
         <span class="day-more">detail</span>
@@ -458,6 +379,7 @@ footer p{ max-width:62ch }
 
     <details class="day rise">
       <summary>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/City_Palace_Udaipur_Rajasthan_India.JPG/960px-City_Palace_Udaipur_Rajasthan_India.JPG" alt="City Palace, Udaipur, above Lake Pichola" title="City Palace Udaipur Rajasthan India.JPG by Hirumon (CC BY 3.0)" width="120" height="120" class="thumb" loading="lazy" decoding="async">
         <span class="day-date">Thu 17</span>
         <span class="day-what">Udaipur, day one<span class="s">She lands late morning, all four together by noon</span></span>
         <span class="day-more">detail</span>
@@ -477,6 +399,7 @@ footer p{ max-width:62ch }
 
     <details class="day rise">
       <summary>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Monsoon_palace_udaipur.jpg/960px-Monsoon_palace_udaipur.jpg" alt="Sajjangarh, the Monsoon Palace, above Udaipur" title="Monsoon palace udaipur.jpg by Imatoz (CC BY-SA 4.0)" width="120" height="120" class="thumb" loading="lazy" decoding="async">
         <span class="day-date">Fri 18</span>
         <span class="day-what">Udaipur, day two<span class="s">Sunrise on the hills, then the plans split at bedtime</span></span>
         <span class="day-more">detail</span>
@@ -488,7 +411,6 @@ footer p{ max-width:62ch }
         <div class="row"><time>16:00</time><div><b>Sajjangarh Monsoon Palace</b><p>Hilltop palace above the sanctuary with the whole lake system laid out below. Cars stop at the gate, take the shuttle, go late for golden hour. In cloud it is a wall of white, so swap to the Crystal Gallery.</p></div><span class="rs">280</span></div>
         <div class="row"><time>18:30</time><div><b>Hathi Pol and Bada Bazaar</b><p>Bandhani, Pichwai miniatures, silver by weight. Open at about 60% of the asking price. Buy Mewari things here. Jaipur sells Jaipur things.</p></div><span class="rs">varies</span></div>
         <div class="row"><time>20:30</time><div><b>Laal maas at Tribute</b><p>The Mewari mutton curry the state is actually known for, red from Mathania chillies rather than tomato. Share a dal baati churma alongside it.</p></div><span class="rs">450</span></div>
-
         <div class="row only" data-only="A"><time>22:30</time><div><b>Keep the room until 23:30 <span class="flag fa">A</span></b><p>You paid for Friday night, so use it. Shower and repack. Ask for the late checkout when you book and nobody minds.</p></div><span class="rs">included</span></div>
         <div class="row only" data-only="A"><time>00:25</time><div><b>12982 out of Udaipur City <span class="flag fa">A</span></b><p>These are the small hours of Saturday, so the ticket is dated Sat 19. Ten-minute halt, board briskly.</p></div><span class="rs">850</span></div>
         <div class="row only" data-only="B"><time>22:00</time><div><b>An early night <span class="flag fb">B</span></b><p>Tomorrow is a 200 km round trip into the Aravallis leaving at 07:30. This is the only night of the trip with a real reason to be asleep before midnight.</p></div><span class="rs">included</span></div>
@@ -497,6 +419,7 @@ footer p{ max-width:62ch }
 
     <details class="day rise only" data-only="B">
       <summary>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/2nd_longest_fort_wall_of_Kumbhalgarh_fort.jpg/960px-2nd_longest_fort_wall_of_Kumbhalgarh_fort.jpg" alt="The perimeter wall at Kumbhalgarh Fort" title="2nd longest fort wall of Kumbhalgarh fort.jpg by Skmining (CC BY-SA 4.0)" width="120" height="120" class="thumb" loading="lazy" decoding="async">
         <span class="day-date">Sat 19</span>
         <span class="day-what">Kumbhalgarh and Ranakpur <span class="flag fb">B</span><span class="s">Then 12982 at 00:25, ticket dated Sun 20</span></span>
         <span class="day-more">detail</span>
@@ -513,6 +436,7 @@ footer p{ max-width:62ch }
 
     <details class="day rise only" data-only="A">
       <summary>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Jaipur_03-2016_02_Amber_Fort.jpg/960px-Jaipur_03-2016_02_Amber_Fort.jpg" alt="Amer Fort above Maota Lake" title="Jaipur 03-2016 02 Amber Fort.jpg by A.Savin (FAL)" width="120" height="120" class="thumb" loading="lazy" decoding="async">
         <span class="day-date">Sat 19</span>
         <span class="day-what">Jaipur, the Amer ridge <span class="flag fa">A</span><span class="s">In around dawn off 12982</span></span>
         <span class="day-more">detail</span>
@@ -531,6 +455,7 @@ footer p{ max-width:62ch }
 
     <details class="day rise">
       <summary>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/960px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg" alt="The east facade of Hawa Mahal" title="East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg by Chainwit. (CC BY-SA 4.0)" width="120" height="120" class="thumb" loading="lazy" decoding="async">
         <span class="day-date">Sun 20</span>
         <span class="day-what">Jaipur, the second day<span class="s">Walled city on Plan A, the Amer ridge on Plan B</span></span>
         <span class="day-more">detail</span>
@@ -549,6 +474,7 @@ footer p{ max-width:62ch }
 
     <details class="day rise">
       <summary>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Patrika_Gate_Jawahar_Circle_Jaipur_2022-07.jpg/960px-Patrika_Gate_Jawahar_Circle_Jaipur_2022-07.jpg" alt="Patrika Gate at Jawahar Circle, Jaipur" title="Patrika Gate Jawahar Circle Jaipur 2022-07.jpg by Chainwit. (CC BY-SA 4.0)" width="120" height="120" class="thumb" loading="lazy" decoding="async">
         <span class="day-date">Mon 21</span>
         <span class="day-what">Last day, then everyone leaves<span class="s">Her flight 19:00, the other three on 12016 at about 17:35</span></span>
         <span class="day-more">detail</span>
@@ -565,10 +491,98 @@ footer p{ max-width:62ch }
   </div>
 </section>
 
-<!-- ═══ 03 TICKETS ═══ -->
+<!-- ═══ 03 SIGHTS ═══ -->
+<section id="sights">
+  <div class="wrap">
+    <div class="head"><span class="num">03</span><h2>What you are actually going to see</h2></div>
+    <p class="sub">The nine that carry the trip, in roughly the order you meet them. Everything here is already in the timetable above; this is the version you can show somebody in ten seconds.</p>
+    <div class="gal">
+      <figure class="shot rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/20191207_Lake_Pichola%2C_Udaipur%2C_1652_7315.jpg/960px-20191207_Lake_Pichola%2C_Udaipur%2C_1652_7315.jpg" alt="Boats on Lake Pichola" title="20191207 Lake Pichola, Udaipur, 1652 7315.jpg by Jakub Hałun (CC BY-SA 4.0)" width="800" height="600" class="shot-img" loading="lazy" decoding="async">
+        <figcaption><b>Lake Pichola</b><span>Sunset boat from Rameshwar Ghat. Thu, 17:15.</span></figcaption>
+      </figure>
+      <figure class="shot rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Jag_Mandir_Palace.jpg/960px-Jag_Mandir_Palace.jpg" alt="Jag Mandir island palace on Lake Pichola" title="Jag Mandir Palace.jpg by Unknown (Public domain)" width="800" height="600" class="shot-img" loading="lazy" decoding="async">
+        <figcaption><b>Jag Mandir</b><span>The island the boat halts at.</span></figcaption>
+      </figure>
+      <figure class="shot rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Saheliyon-ki-Bari_%28Udaipur%29.jpg/960px-Saheliyon-ki-Bari_%28Udaipur%29.jpg" alt="Fountains at Saheliyon ki Bari" title="Saheliyon-ki-Bari (Udaipur).jpg by Kshitiz Sikka (CC BY-SA 4.0)" width="800" height="600" class="shot-img" loading="lazy" decoding="async">
+        <figcaption><b>Saheliyon ki Bari</b><span>Fri, 10:30. Best in monsoon.</span></figcaption>
+      </figure>
+      <figure class="shot rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/20191219_Panna_Meena_ka_Kund_step_well%2C_Amber%2C_Jaipur%2C_1130_9630.jpg/960px-20191219_Panna_Meena_ka_Kund_step_well%2C_Amber%2C_Jaipur%2C_1130_9630.jpg" alt="Panna Meena ka Kund stepwell near Amer" title="20191219 Panna Meena ka Kund step well, Amber, Jaipur, 1130 9630.jpg by Jakub Hałun (CC BY-SA 4.0)" width="800" height="600" class="shot-img" loading="lazy" decoding="async">
+        <figcaption><b>Panna Meena ka Kund</b><span>08:00, before Amer opens. Free.</span></figcaption>
+      </figure>
+      <figure class="shot rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Jaigarh_Fort%2C_Jaipur%2C_20191218_1554_9349.jpg/960px-Jaigarh_Fort%2C_Jaipur%2C_20191218_1554_9349.jpg" alt="Jaigarh Fort above Amer" title="Jaigarh Fort, Jaipur, 20191218 1554 9349.jpg by Jakub Hałun (CC BY-SA 4.0)" width="800" height="600" class="shot-img" loading="lazy" decoding="async">
+        <figcaption><b>Jaigarh Fort</b><span>Ten minutes uphill from Amer. 100.</span></figcaption>
+      </figure>
+      <figure class="shot rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Doors_of_Jantar_Mantar.jpg/960px-Doors_of_Jantar_Mantar.jpg" alt="Instruments at Jantar Mantar, Jaipur" title="Doors of Jantar Mantar.jpg by Sudipta Maulik (CC BY-SA 4.0)" width="800" height="600" class="shot-img" loading="lazy" decoding="async">
+        <figcaption><b>Jantar Mantar</b><span>Take the guide. Composite ticket.</span></figcaption>
+      </figure>
+      <figure class="shot rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Nahargarh_Fort%2C_Jaipur%2C_20191218_1529_9314.jpg/960px-Nahargarh_Fort%2C_Jaipur%2C_20191218_1529_9314.jpg" alt="Nahargarh Fort above Jaipur" title="Nahargarh Fort, Jaipur, 20191218 1529 9314.jpg by Jakub Hałun (CC BY-SA 4.0)" width="800" height="600" class="shot-img" loading="lazy" decoding="async">
+        <figcaption><b>Nahargarh</b><span>Sunset from the western bastion.</span></figcaption>
+      </figure>
+      <figure class="shot rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg/960px-Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg" alt="Jal Mahal on Man Sagar lake" title="Jaipur 03-2016 39 Jal Mahal - Water Palace.jpg by A.Savin (FAL)" width="800" height="600" class="shot-img" loading="lazy" decoding="async">
+        <figcaption><b>Jal Mahal</b><span>Five minutes on the causeway.</span></figcaption>
+      </figure>
+      <figure class="shot rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Pitam_Niwas_Chowk%2C_City_Palace%2C_Jaipur%2C_20191218_0959_9057.jpg/960px-Pitam_Niwas_Chowk%2C_City_Palace%2C_Jaipur%2C_20191218_0959_9057.jpg" alt="Pritam Niwas Chowk, City Palace, Jaipur" title="Pitam Niwas Chowk, City Palace, Jaipur, 20191218 0959 9057.jpg by Jakub Hałun (CC BY-SA 4.0)" width="800" height="600" class="shot-img" loading="lazy" decoding="async">
+        <figcaption><b>City Palace, Jaipur</b><span>The four painted seasonal doorways. 300.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 04 EAT ═══ -->
+<section id="eat" class="tint">
+  <div class="wrap">
+    <div class="head"><span class="num">04</span><h2>Eat these eight</h2></div>
+    <p class="sub">Rajasthani food is desert food, built on gram flour, dried lentil, ghee and chilli because for most of the year there was nothing fresh and green. Once you know that, the menu makes sense.</p>
+    <div class="gal">
+      <figure class="dish rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Odia_Mutton_Curry_%28Mansha_Tarkari%29.jpg/960px-Odia_Mutton_Curry_%28Mansha_Tarkari%29.jpg" alt="A north Indian mutton curry" title="Odia Mutton Curry (Mansha Tarkari).jpg by Satwik Cuttack (CC BY-SA 4.0)" width="700" height="520" class="dish-img" loading="lazy" decoding="async">
+        <figcaption><b>Laal maas</b><span>Red from Mathania chillies, not tomato.</span><em>Tribute, Udaipur</em></figcaption>
+      </figure>
+      <figure class="dish rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/%22Delectable_Dal_Baati_Churma%22.jpg/960px-%22Delectable_Dal_Baati_Churma%22.jpg" alt="Dal baati churma on a plate" title="&quot;Delectable Dal Baati Churma&quot;.jpg by Mahi Tatavarty (CC BY-SA 4.0)" width="700" height="520" class="dish-img" loading="lazy" decoding="async">
+        <figcaption><b>Dal baati churma</b><span>Baked wheat balls, ghee, sweet churma. One plate between two.</span><em>Both cities</em></figcaption>
+      </figure>
+      <figure class="dish rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Kachori_MA23.jpg/960px-Kachori_MA23.jpg" alt="Kachori, a fried Indian snack" title="Kachori MA23.jpg by Rajeeb Dutta (CC BY-SA 3.0)" width="700" height="520" class="dish-img" loading="lazy" decoding="async">
+        <figcaption><b>Pyaaz kachori</b><span>08:00, straight out of the pan. Get the mawa one too.</span><em>Rawat, Jaipur</em></figcaption>
+      </figure>
+      <figure class="dish rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Home_Ghewar_sweet.jpg/960px-Home_Ghewar_sweet.jpg" alt="Ghewar, a disc-shaped Rajasthani sweet" title="Home Ghewar sweet.jpg by Patelaahil (CC BY-SA 4.0)" width="700" height="520" class="dish-img" loading="lazy" decoding="async">
+        <figcaption><b>Paneer ghewar</b><span>Monsoon is literally the ghewar season.</span><em>LMB, Johari Bazaar</em></figcaption>
+      </figure>
+      <figure class="dish rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Gatte_ki_sabzi_served_with_aamras_and_garlic_chutney.jpg/960px-Gatte_ki_sabzi_served_with_aamras_and_garlic_chutney.jpg" alt="Gatte ki sabzi with chutney" title="Gatte ki sabzi served with aamras and garlic chutney.jpg by Kanikatwl (CC BY-SA 4.0)" width="700" height="520" class="dish-img" loading="lazy" decoding="async">
+        <figcaption><b>Gatte ki sabzi</b><span>Gram-flour dumplings in yoghurt. Better in Udaipur.</span><em>Anywhere in Mewar</em></figcaption>
+      </figure>
+      <figure class="dish rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Rajasthani_Thali_at_Rajdhani.jpg/960px-Rajasthani_Thali_at_Rajdhani.jpg" alt="A Rajasthani thali with many small bowls" title="Rajasthani Thali at Rajdhani.jpg by Manasi nafde (CC BY-SA 4.0)" width="700" height="520" class="dish-img" loading="lazy" decoding="async">
+        <figcaption><b>Unlimited thali</b><span>Sixteen bowls, refilled until you stop them.</span><em>Natraj, Udaipur</em></figcaption>
+      </figure>
+      <figure class="dish rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Real_fruit_lassi_-_Planet_India.jpg/960px-Real_fruit_lassi_-_Planet_India.jpg" alt="A lassi served in a cup" title="Real fruit lassi - Planet India.jpg by Andy Li (CC0)" width="700" height="520" class="dish-img" loading="lazy" decoding="async">
+        <figcaption><b>Lassi in a kulhad</b><span>Thick enough to stand a spoon in. Check the shop number.</span><em>Lassiwala, MI Road</em></figcaption>
+      </figure>
+      <figure class="dish rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Golgappa_Pani_Puri_India.jpg/960px-Golgappa_Pani_Puri_India.jpg" alt="Golgappa and pani puri street food" title="Golgappa Pani Puri India.jpg by Yusuke Kawasaki (CC BY 2.0)" width="700" height="520" class="dish-img" loading="lazy" decoding="async">
+        <figcaption><b>The whole court</b><span>Twenty stalls, one entry fee. Graze, do not order a meal.</span><em>Masala Chowk, Jaipur</em></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 05 TICKETS ═══ -->
 <section id="tickets">
   <div class="wrap">
-    <div class="head"><span class="num">03</span><h2>Five tickets, one trap</h2></div>
+    <div class="head"><span class="num">05</span><h2>Five tickets, one trap</h2></div>
     <p class="sub">Reservations open exactly 60 days out and all three trains run full in September. The two air legs are the only cost that gets meaningfully worse with delay, so they go first.</p>
 
     <div class="note rise" style="margin-bottom:20px">
@@ -609,10 +623,10 @@ footer p{ max-width:62ch }
   </div>
 </section>
 
-<!-- ═══ 04 COST ═══ -->
-<section id="cost">
+<!-- ═══ 06 COST ═══ -->
+<section id="cost" class="tint">
   <div class="wrap">
-    <div class="head"><span class="num">04</span><h2>What it costs</h2></div>
+    <div class="head"><span class="num">06</span><h2>What it costs</h2></div>
     <p class="sub">Per person, in rupees. The whole gap between the two columns is two air tickets, because everything on the ground is identical. These are published rates rather than live inventory, so treat them as good to about 15%.</p>
 
     <div class="tbl tbl-scroll rise">
@@ -655,58 +669,53 @@ footer p{ max-width:62ch }
   </div>
 </section>
 
-<!-- ═══ 05 SKIPPING ═══ -->
+<!-- ═══ 07 SKIPPING ═══ -->
 <section id="skipping">
   <div class="wrap">
-    <div class="head"><span class="num">05</span><h2>What we are skipping</h2></div>
+    <div class="head"><span class="num">07</span><h2>What we are skipping</h2></div>
     <p class="sub">Five days does not hold Rajasthan. Naming the losses now is how you stop wondering about them halfway through the trip.</p>
-
-    <div class="grid rise">
-      <div class="card">
-        <h3>Chittorgarh</h3>
-        <p>The largest fort in India, 280 hectares on a hill, two hours up the line from Udaipur. Close enough to taunt you, and it wants a full day of its own.</p>
-        <span class="meta">Needs a sixth day</span>
-      </div>
-      <div class="card">
-        <h3>Kumbhalgarh and Ranakpur</h3>
-        <p>Thirty-six km of wall, and 1,444 marble pillars. The whole reason Plan B exists.</p>
-        <span class="meta">Plan B buys both</span>
-      </div>
-      <div class="card">
-        <h3>Chand Baori, Abhaneri</h3>
-        <p>Thirteen storeys and 3,500 steps down into the ground in perfect symmetry, on the Jaipur to Agra road.</p>
-        <span class="meta">Half a Jaipur day</span>
-      </div>
-      <div class="card">
-        <h3>Pushkar</h3>
-        <p>The only Brahma temple in India, fifty-two ghats around a small lake, two and a half hours from Jaipur on the Ajmer line.</p>
-        <span class="meta">Use the spare leave day</span>
-      </div>
-      <div class="card">
-        <h3>Hot air balloon over Amer</h3>
-        <p>Sky Waltz flies the ridge at first light, and mid-September is roughly when the season opens. The most memorable hour available on this trip.</p>
-        <span class="meta">11,000 and a 05:00 alarm</span>
-      </div>
-      <div class="card">
-        <h3>Jodhpur and Jaisalmer</h3>
-        <p>Mehrangarh, the blue city, and a living fort in the middle of the Thar. Western Rajasthan is its own five days.</p>
-        <span class="meta">A separate trip, in December</span>
-      </div>
+    <div class="gal">
+      <figure class="miss rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Vijaya_Stambha%2C_Chittorgarh_2011-12-14_9.jpg/960px-Vijaya_Stambha%2C_Chittorgarh_2011-12-14_9.jpg" alt="Vijay Stambha tower at Chittorgarh Fort" title="Vijaya Stambha, Chittorgarh 2011-12-14 9.jpg by Ratnesh1948 (CC BY-SA 4.0)" width="700" height="440" class="miss-img" loading="lazy" decoding="async">
+        <figcaption><b>Chittorgarh</b><p>The largest fort in India, 280 hectares, two hours up the line from Udaipur. Close enough to taunt you.</p><span class="meta">Needs a sixth day</span></figcaption>
+      </figure>
+      <figure class="miss rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Pillars_of_Ranakpur_Jain_Temple_02.jpg/960px-Pillars_of_Ranakpur_Jain_Temple_02.jpg" alt="Carved marble pillars at Ranakpur Jain temple" title="Pillars of Ranakpur Jain Temple 02.jpg by Banerjeedebasis (CC BY-SA 4.0)" width="700" height="440" class="miss-img" loading="lazy" decoding="async">
+        <figcaption><b>Ranakpur</b><p>Fourteen hundred and forty-four marble pillars, no two carved alike, under twenty-nine halls of ceiling.</p><span class="meta">Plan B buys it</span></figcaption>
+      </figure>
+      <figure class="miss rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Abhaneri-Chand_Baori-13-Stufenbrunnen-2018-gje.jpg/960px-Abhaneri-Chand_Baori-13-Stufenbrunnen-2018-gje.jpg" alt="Chand Baori stepwell at Abhaneri" title="Abhaneri-Chand Baori-13-Stufenbrunnen-2018-gje.jpg by Gerd Eichmann (CC BY 4.0)" width="700" height="440" class="miss-img" loading="lazy" decoding="async">
+        <figcaption><b>Chand Baori</b><p>Thirteen storeys and 3,500 steps into the ground in perfect symmetry, on the Jaipur to Agra road.</p><span class="meta">Half a Jaipur day</span></figcaption>
+      </figure>
+      <figure class="miss rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Ghats_oni_Pushkar%27s_lake_being_dredged_Rajasthan.jpg/960px-Ghats_oni_Pushkar%27s_lake_being_dredged_Rajasthan.jpg" alt="Ghats at Pushkar lake" title="Ghats oni Pushkar&#x27;s lake being dredged Rajasthan.jpg by Pierre André Leclercq (CC0)" width="700" height="440" class="miss-img" loading="lazy" decoding="async">
+        <figcaption><b>Pushkar</b><p>The only Brahma temple in India and fifty-two ghats round a small lake, on the Ajmer line.</p><span class="meta">Use the spare leave day</span></figcaption>
+      </figure>
+      <figure class="miss rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Hot_Air_Balloon_Ride_by_Sky_Waltz.jpg/960px-Hot_Air_Balloon_Ride_by_Sky_Waltz.jpg" alt="A hot air balloon over Rajasthan" title="Hot Air Balloon Ride by Sky Waltz.jpg by Meeta (Public domain)" width="700" height="440" class="miss-img" loading="lazy" decoding="async">
+        <figcaption><b>Balloon over Amer</b><p>Sky Waltz flies the ridge at first light, and mid-September is roughly when the season opens.</p><span class="meta">11,000 and a 05:00 alarm</span></figcaption>
+      </figure>
+      <figure class="miss rise">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/20191210_Mehrangarh_Fort%2C_Jodhpur_1016_7834.jpg/960px-20191210_Mehrangarh_Fort%2C_Jodhpur_1016_7834.jpg" alt="Mehrangarh Fort above the blue city of Jodhpur" title="20191210 Mehrangarh Fort, Jodhpur 1016 7834.jpg by Jakub Hałun (CC BY-SA 4.0)" width="700" height="440" class="miss-img" loading="lazy" decoding="async">
+        <figcaption><b>Jodhpur and Jaisalmer</b><p>Mehrangarh, the blue city, and a living fort in the Thar. Western Rajasthan is its own five days.</p><span class="meta">A separate trip</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- ═══ 06 PRACTICALS ═══ -->
-<section id="kit">
+<!-- ═══ 08 PRACTICALS ═══ -->
+<section id="kit" class="tint">
   <div class="wrap">
-    <div class="head"><span class="num">06</span><h2>Practicals</h2></div>
+    <div class="head"><span class="num">08</span><h2>Practicals</h2></div>
     <p class="sub">Mid-September is the narrow window where Rajasthan is still green and already cheap. The lakes are the fullest they get all year, at roughly 40% off peak rates, in exchange for a few afternoon showers and real humidity.</p>
 
-    <!-- photo: Amer Fort ramparts in early light. picsum seed is a stand-in for a real shot. -->
-    <div class="plate rise" style="--shot:url('https://picsum.photos/seed/jaipur-amer-fort-ramparts-morning/1500/800')">
-      <span class="tiny">Weather, 16 to 21 September</span>
-      <h2>30 to 33 degrees, humid, a shower most afternoons</h2>
-      <p>Pack a rain shell, not a sweater. Nights do not drop below 24. Every outdoor item in the timetable has its wet-weather swap written into the same line.</p>
+    <div class="plate rise">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Jaipur_City_and_Nahargarh_fort.jpg/1920px-Jaipur_City_and_Nahargarh_fort.jpg" alt="Jaipur seen from Nahargarh Fort" loading="lazy" decoding="async">
+      <div class="inner">
+        <span class="tiny">Weather, 16 to 21 September</span>
+        <h2>30 to 33 degrees, humid, a shower most afternoons</h2>
+        <p>Pack a rain shell, not a sweater. Nights do not drop below 24. Every outdoor item in the timetable has its wet-weather swap written into the same line.</p>
+      </div>
     </div>
 
     <div class="grid rise">
@@ -741,13 +750,12 @@ footer p{ max-width:62ch }
         </ul>
       </div>
       <div class="card">
-        <h3>Eat these</h3>
+        <h3>Getting around</h3>
         <ul>
-          <li>Laal maas in Udaipur. Red from chilli, not tomato</li>
-          <li>Dal baati churma. One plate between two</li>
-          <li>Pyaaz kachori at Rawat, 08:00, straight out of the pan</li>
-          <li>Paneer ghewar at LMB. Monsoon is the ghewar season</li>
-          <li>Gatte ki sabzi, reliably better in Udaipur than in Jaipur</li>
+          <li>Udaipur old city is walkable end to end in twenty minutes</li>
+          <li>Scooters 400 a day, and the way to do Bahubali and Sajjangarh</li>
+          <li>Jaipur is not walkable between sights. Autos, and agree the fare first</li>
+          <li>Amer is 11 km out of Jaipur. Leave by 08:00 on a weekend</li>
         </ul>
       </div>
     </div>
@@ -758,6 +766,44 @@ footer p{ max-width:62ch }
   <div class="wrap">
     <p><strong>Udaipur and Jaipur, Wed 16 to Mon 21 September 2026.</strong> Four travellers, three trains, two plans.</p>
     <p style="margin-top:8px">Train timings checked against published timetables. Fares and entry fees are September bands rather than live inventory. Reconfirm every PNR before you travel.</p>
+    <details class="credits">
+      <summary>Photograph credits</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Pichola_lake_sunset.JPG">Pichola lake sunset.JPG</a> <span>Arjuncm3 &middot; CC BY-SA 3.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Udaipur_City_railway_station_(5).jpg">Udaipur City railway station (5).jpg</a> <span>Ji-Elle &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:City_Palace_Udaipur_Rajasthan_India.JPG">City Palace Udaipur Rajasthan India.JPG</a> <span>Hirumon &middot; CC BY 3.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Monsoon_palace_udaipur.jpg">Monsoon palace udaipur.jpg</a> <span>Imatoz &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2nd_longest_fort_wall_of_Kumbhalgarh_fort.jpg">2nd longest fort wall of Kumbhalgarh fort.jpg</a> <span>Skmining &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_02_Amber_Fort.jpg">Jaipur 03-2016 02 Amber Fort.jpg</a> <span>A.Savin &middot; FAL</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg">East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg</a> <span>Chainwit. &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Patrika_Gate_Jawahar_Circle_Jaipur_2022-07.jpg">Patrika Gate Jawahar Circle Jaipur 2022-07.jpg</a> <span>Chainwit. &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:20191207_Lake_Pichola,_Udaipur,_1652_7315.jpg">20191207 Lake Pichola, Udaipur, 1652 7315.jpg</a> <span>Jakub Hałun &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Jag_Mandir_Palace.jpg">Jag Mandir Palace.jpg</a> <span>Unknown &middot; Public domain</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Saheliyon-ki-Bari_(Udaipur).jpg">Saheliyon-ki-Bari (Udaipur).jpg</a> <span>Kshitiz Sikka &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:20191219_Panna_Meena_ka_Kund_step_well,_Amber,_Jaipur,_1130_9630.jpg">20191219 Panna Meena ka Kund step well, Amber, Jaipur, 1130 9630.jpg</a> <span>Jakub Hałun &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Jaigarh_Fort,_Jaipur,_20191218_1554_9349.jpg">Jaigarh Fort, Jaipur, 20191218 1554 9349.jpg</a> <span>Jakub Hałun &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Doors_of_Jantar_Mantar.jpg">Doors of Jantar Mantar.jpg</a> <span>Sudipta Maulik &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Nahargarh_Fort,_Jaipur,_20191218_1529_9314.jpg">Nahargarh Fort, Jaipur, 20191218 1529 9314.jpg</a> <span>Jakub Hałun &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg">Jaipur 03-2016 39 Jal Mahal - Water Palace.jpg</a> <span>A.Savin &middot; FAL</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Pitam_Niwas_Chowk,_City_Palace,_Jaipur,_20191218_0959_9057.jpg">Pitam Niwas Chowk, City Palace, Jaipur, 20191218 0959 9057.jpg</a> <span>Jakub Hałun &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Odia_Mutton_Curry_(Mansha_Tarkari).jpg">Odia Mutton Curry (Mansha Tarkari).jpg</a> <span>Satwik Cuttack &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:"Delectable_Dal_Baati_Churma".jpg">&quot;Delectable Dal Baati Churma&quot;.jpg</a> <span>Mahi Tatavarty &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kachori_MA23.jpg">Kachori MA23.jpg</a> <span>Rajeeb Dutta &middot; CC BY-SA 3.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Home_Ghewar_sweet.jpg">Home Ghewar sweet.jpg</a> <span>Patelaahil &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Gatte_ki_sabzi_served_with_aamras_and_garlic_chutney.jpg">Gatte ki sabzi served with aamras and garlic chutney.jpg</a> <span>Kanikatwl &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Rajasthani_Thali_at_Rajdhani.jpg">Rajasthani Thali at Rajdhani.jpg</a> <span>Manasi nafde &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Real_fruit_lassi_-_Planet_India.jpg">Real fruit lassi - Planet India.jpg</a> <span>Andy Li &middot; CC0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Golgappa_Pani_Puri_India.jpg">Golgappa Pani Puri India.jpg</a> <span>Yusuke Kawasaki &middot; CC BY 2.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Vijaya_Stambha,_Chittorgarh_2011-12-14_9.jpg">Vijaya Stambha, Chittorgarh 2011-12-14 9.jpg</a> <span>Ratnesh1948 &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Pillars_of_Ranakpur_Jain_Temple_02.jpg">Pillars of Ranakpur Jain Temple 02.jpg</a> <span>Banerjeedebasis &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Abhaneri-Chand_Baori-13-Stufenbrunnen-2018-gje.jpg">Abhaneri-Chand Baori-13-Stufenbrunnen-2018-gje.jpg</a> <span>Gerd Eichmann &middot; CC BY 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Ghats_oni_Pushkar's_lake_being_dredged_Rajasthan.jpg">Ghats oni Pushkar&#x27;s lake being dredged Rajasthan.jpg</a> <span>Pierre André Leclercq &middot; CC0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Ride_by_Sky_Waltz.jpg">Hot Air Balloon Ride by Sky Waltz.jpg</a> <span>Meeta &middot; Public domain</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:20191210_Mehrangarh_Fort,_Jodhpur_1016_7834.jpg">20191210 Mehrangarh Fort, Jodhpur 1016 7834.jpg</a> <span>Jakub Hałun &middot; CC BY-SA 4.0</span></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Jaipur_City_and_Nahargarh_fort.jpg">Jaipur City and Nahargarh fort.jpg</a> <span>Harshil s mehta &middot; CC BY 4.0</span></li>
+      </ul>
+      <p style="margin-top:12px">All photographs from Wikimedia Commons, used under the licence noted against each. The mutton curry shown for laal maas is an Odia mansha tarkari; every other photograph is of the place or dish it names.</p>
+    </details>
   </div>
 </footer>
 

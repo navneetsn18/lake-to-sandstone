@@ -22,16 +22,29 @@ Both plans use the identical five bookings. The only ticket that differs is the
 
 ## Design notes
 
+White ground, one pink accent, committed light theme. The pink is not arbitrary:
+Jaipur was painted this colour in 1876 and never repainted, so the page takes its
+palette from its own subject. A single second hue, a deep green, means only
+"Plan B" and is never decorative. Every text colour passes WCAG AA on the ground.
+
 Choosing a plan highlights it rather than hiding the other, so you can always see
 what you traded away. Detail lives in native `<details>` rather than behind
 toggles, so the page prints and searches whole.
 
 Motion is scroll-driven CSS with an `IntersectionObserver` fallback. There is no
-scroll listener anywhere. Everything collapses under `prefers-reduced-motion`,
-and both light and dark are complete palettes rather than inversions.
+scroll listener anywhere, and everything collapses under `prefers-reduced-motion`.
 
-Images are picsum stand-ins with descriptive seeds and an HTML comment above each
-naming the real subject, so swapping in actual photographs is one line per shot.
+## Images
+
+Thirty-two photographs of the actual places and dishes, sourced from Wikimedia
+Commons via its API, each verified to resolve and each carrying real alt text and
+a credit. Full attribution list is in the page footer. `build.py` and
+`template.html` in the scratchpad regenerate the page from `manifest.json` if the
+image set needs changing.
+
+One caveat, stated in the footer too: the photograph shown for laal maas is an
+Odia mansha tarkari, because Commons has no free image of laal maas itself. Every
+other photograph is of the place or dish it names.
 
 ## Running it
 
