@@ -625,6 +625,32 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
   font-size:12.5px; color:var(--ink-3); display:flex; justify-content:space-between; gap:12px;
 }
 .shape-foot span:last-child{ font-family:var(--mono); font-variant-numeric:tabular-nums; letter-spacing:-.02em; color:var(--ink-2) }
+
+/* ══════════ WHAT YOU MISS ══════════ */
+.miss-stack{ display:flex; flex-direction:column; gap:18px }
+.miss{ list-style:none; margin:0; padding:0 }
+.miss li{ padding:15px 0; border-top:1px solid var(--hair-2) }
+.miss li:first-child{ padding-top:0; border-top:0 }
+.miss li:last-child{ padding-bottom:0 }
+.miss h4{
+  display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;
+  margin-bottom:5px; font-size:15.5px;
+}
+.miss h4 span{
+  font-family:var(--mono); font-size:11.5px; font-weight:400;
+  letter-spacing:-.02em; color:var(--ink-3); white-space:nowrap;
+}
+.miss p{ margin:0 0 9px; font-size:14px; line-height:1.48; color:var(--ink-2) }
+.miss .how{
+  display:flex; align-items:baseline; gap:8px;
+  font-size:12.6px; line-height:1.42; color:var(--accent);
+}
+.miss .how::before{ content:"\21B3"; font-family:var(--mono); font-size:12px; color:var(--accent-mid) }
+.miss .how.cold{ color:var(--ink-3) }
+.miss .how.cold::before{ content:"\00D7"; color:var(--ink-3) }
+.core > h3 + .miss-lede{
+  margin:-6px 0 16px; font-size:13.8px; line-height:1.45; color:var(--ink-3);
+}
 </style>
 </head>
 <body>
@@ -756,6 +782,124 @@ footer b{ font-family:var(--serif); font-weight:400; font-size:17px; color:var(-
           </ol>
           <div class="shape-foot"><span>Udaipur 3 · Jaipur 2</span><span>₹19,950 / ₹30,950</span></div>
         </div>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:34px">
+      <div class="split-sticky rise">
+        <span class="badge">The cost of choosing</span>
+        <h3>What you're<br>leaving out.</h3>
+        <p style="color:var(--ink-2);font-size:15px;margin-top:14px">Five days does not hold Rajasthan. The top card changes with the plan you've picked; the two below it are true either way. Distances are from the city you'd be leaving.</p>
+      </div>
+
+      <div class="rise d1 miss-stack">
+
+        <!-- plan-aware: what this plan specifically costs you -->
+        <div class="bezel" data-p="1"><div class="core">
+          <h3>Plan 1 gives up</h3>
+          <p class="miss-lede">Two days in Udaipur is enough for the city and nothing beyond it. Everything here is a day trip into the Aravallis that Plan 2 buys back.</p>
+          <ul class="miss">
+            <li>
+              <h4>Kumbhalgarh Fort <span>85 km · 2 h</span></h4>
+              <p>A perimeter wall 36 km long, the second longest continuous wall on earth, wrapped around 360 temples and the palace where Maharana Pratap was born. You can walk out along the ramparts and meet nobody.</p>
+              <span class="how">Switch to Plan 2 — it exists for this.</span>
+            </li>
+            <li>
+              <h4>Ranakpur Jain Temple <span>95 km · 2 h 15</span></h4>
+              <p>Fourteen hundred and forty-four marble pillars under twenty-nine halls of ceiling, and no two of them carved alike. Open to non-Jain visitors from noon.</p>
+              <span class="how">Plan 2 only — it pairs with Kumbhalgarh on one cab.</span>
+            </li>
+            <li>
+              <h4>Jaisamand Lake, Eklingji, Nagda <span>22–50 km</span></h4>
+              <p>The second-largest artificial lake in Asia, and a pair of 10th-century temple complexes north of the city that almost no itinerary includes.</p>
+              <span class="how">A half day — swap out Sajjangarh on the Friday.</span>
+            </li>
+          </ul>
+        </div></div>
+
+        <div class="bezel" data-p="2"><div class="core">
+          <h3>Plan 2 gives up</h3>
+          <p class="miss-lede">Nothing dramatic — no single landmark disappears. What goes is the slack, and slack is what makes a last day feel like a holiday rather than a transfer.</p>
+          <ul class="miss">
+            <li>
+              <h4>The unhurried Monday <span>3 h → 1 h</span></h4>
+              <p>Bapu and Johari Bazaar drop to a single hour with an alarm on it, wedged between City Palace and Patrika Gate. Mojris, block print and blue pottery all want longer than that.</p>
+              <span class="how">Anokhi in C-Scheme — fixed prices, no haggling, far faster.</span>
+            </li>
+            <li>
+              <h4>Albert Hall Museum <span>on the composite</span></h4>
+              <p>An Indo-Saracenic pile in Ram Niwas Garden with an actual Egyptian mummy, Persian carpets and Rajput arms. Already paid for by the composite ticket, and there's no afternoon left to spend it in.</p>
+              <span class="how">Trade the Monday bazaar hour for it if museums beat shopping.</span>
+            </li>
+            <li>
+              <h4>Jaigarh Fort <span>10 min from Amer</span></h4>
+              <p>Jaivana, the largest wheeled cannon ever cast, fired exactly once. Emptier than Amer with better views. Plan 1 can push it to the Monday morning; Plan 2 has no spare morning to push it into.</p>
+              <span class="how">Keep it on the Sunday and drop Jal Mahal instead.</span>
+            </li>
+            <li>
+              <h4>The zipline and Chokhi Dhani <span>₹2,200 · ₹1,100</span></h4>
+              <p>Both need an evening. Plan 2's only Jaipur evening is the Sunday, straight off a fort day that started at 05:30 on a station platform.</p>
+              <span class="how">Doable, but you'll be wrecked. Pick one, not both.</span>
+            </li>
+          </ul>
+        </div></div>
+
+        <!-- shared: still bolt-on-able -->
+        <div class="bezel"><div class="core">
+          <h3>Could still be bolted on</h3>
+          <p class="miss-lede">Neither plan includes these, but none of them needs an extra day — only a swap or some money.</p>
+          <ul class="miss">
+            <li>
+              <h4>Hot air balloon over Amer <span>₹11,000 · sunrise</span></h4>
+              <p>Sky Waltz flies over the Amer ridge and the stepwells at first light, and mid-September is roughly when the season opens. The single most memorable hour available anywhere on this trip.</p>
+              <span class="how">A 05:00 alarm on your Jaipur fort day, and a real budget conversation.</span>
+            </li>
+            <li>
+              <h4>Amer sound &amp; light show <span>19:30 · ₹295</span></h4>
+              <p>The fort lit from the Maota Lake side with the story of the Kachwahas narrated over it. Runs nightly in English at 19:30.</p>
+              <span class="how">Costs you one Jaipur dinner. Swap it for Chokhi Dhani, not for Handi.</span>
+            </li>
+            <li>
+              <h4>Chand Baori, Abhaneri <span>95 km · 1 h 30</span></h4>
+              <p>Thirteen storeys and 3,500 steps down into the ground in perfect symmetry — the stepwell every film about India eventually shoots. On the Jaipur–Agra road.</p>
+              <span class="how">Half a Jaipur day, or a stop if anyone continues to Agra afterwards.</span>
+            </li>
+            <li>
+              <h4>Pushkar <span>145 km · 2 h 30</span></h4>
+              <p>The only Brahma temple in India, fifty-two ghats around a small lake, and a bazaar that has been selling to travellers for forty years. Ajmer and the Dargah Sharif are twenty minutes further.</p>
+              <span class="how">Use the spare fourth leave day — it's on the Jaipur–Ajmer line.</span>
+            </li>
+          </ul>
+        </div></div>
+
+        <!-- shared: genuinely another trip -->
+        <div class="bezel"><div class="core">
+          <h3>Another trip</h3>
+          <p class="miss-lede">Real distance, and each wants days you don't have. Worth knowing so you stop feeling bad about them.</p>
+          <ul class="miss">
+            <li>
+              <h4>Chittorgarh Fort <span>115 km · 2 h by rail</span></h4>
+              <p>The largest fort in India — 280 hectares on a hill, Vijay Stambh's nine carved storeys, Rani Padmini's water palace. Close enough to taunt you from the Udaipur line, and it needs a full day of its own.</p>
+              <span class="how cold">A sixth day, or a whole Udaipur day traded for it.</span>
+            </li>
+            <li>
+              <h4>Bundi <span>210 km from Jaipur</span></h4>
+              <p>Stepwells, a blue-washed old town under a crumbling palace, and almost no tourists. The most underrated town in Rajasthan and the hardest to justify on a short trip.</p>
+              <span class="how cold">Two days, and it pairs with Kota rather than with either city here.</span>
+            </li>
+            <li>
+              <h4>Mount Abu <span>165 km from Udaipur</span></h4>
+              <p>Rajasthan's only hill station and the Dilwara temples, whose marble carving is finer than Ranakpur's. Green and cool in September.</p>
+              <span class="how cold">An overnight minimum. It doesn't work as a day trip.</span>
+            </li>
+            <li>
+              <h4>Jodhpur and Jaisalmer <span>250–560 km</span></h4>
+              <p>Mehrangarh, the blue city, and a living fort in the middle of the Thar. Western Rajasthan is its own five days and trying to bolt it on would ruin both halves.</p>
+              <span class="how cold">A separate trip. Book it for December, when the desert is cold.</span>
+            </li>
+          </ul>
+        </div></div>
+
       </div>
     </div>
 

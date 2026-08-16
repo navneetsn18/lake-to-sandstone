@@ -21,6 +21,8 @@ Single static page, no build step, no dependencies. `index.html` is the whole si
 
 - **Day-by-day itinerary** with timings, costs and a written alternate for every slot.
 - **Two plans**, toggled on the deck; the itinerary, checklist and budget all follow.
+- **A what-you're-missing panel** under the two plans: what the chosen plan costs you,
+  what could still be bolted on, and what is honestly another trip.
 - **Three budget modes** — shoestring, balanced, splurge. Switching one rewrites the
   itinerary and recosts the ledger live.
 - **A rain plan.** Every outdoor slot has an indoor twin; the weather toggle swaps them.
